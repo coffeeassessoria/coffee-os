@@ -1,0 +1,11 @@
+{
+  "description": "Coffee Hub OS: carrega o Padrão Coffee e a memória do negócio no início da sessão e pede confirmação antes de comandos git que apagam trabalho.",
+  "hooks": {
+    "SessionStart": [
+      { "hooks": [ { "type": "command", "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/sessao.mjs\"", "timeout": 10 } ] }
+    ],
+    "PreToolUse": [
+      { "matcher": "Bash", "hooks": [ { "type": "command", "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/guarda.mjs\"", "timeout": 5 } ] }
+    ]
+  }
+}

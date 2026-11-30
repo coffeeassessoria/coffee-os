@@ -1,0 +1,4 @@
+.env
+*.key
+entradas/*.csv
+.DS_Store
