@@ -62,6 +62,7 @@ def catalogar(destino):
             "id": rel.with_suffix("").as_posix().lower().replace(" ", "-"),
             "arquivo": rel.as_posix(),
             "categoria": rel.parts[0] if len(rel.parts) > 1 else "geral",
+            "grupo": rel.parts[1].strip("_ ") if len(rel.parts) > 2 else None,
             "duracao_s": duracao(arq),
             "bytes": arq.stat().st_size,
         })
