@@ -21,6 +21,8 @@ Depois, numa pasta com o nome do seu negócio:
 
 Uma entrevista de 5 minutos preenche a memória do negócio. Pronto.
 
+Prefere que a IA faça tudo? Copie o texto de [INSTALAR.md](INSTALAR.md) e cole na conversa.
+
 ## O que vem dentro
 
 | Parte | O que faz |
@@ -31,6 +33,7 @@ Uma entrevista de 5 minutos preenche a memória do negócio. Pronto.
 | Trava no git | Pede confirmação antes de comandos que apagam trabalho. |
 | `/coffee:instalar` | Liga o sistema no negócio com uma entrevista guiada. |
 | `/coffee:abrir` | Abre o dia com foco e pendências comerciais. |
+| `/coffee:instalar-sfx` | Baixa a biblioteca de efeitos sonoros e cria o catálogo para os vídeos motion. |
 
 Próximos módulos: comercial (atendimento, SDR, follow-up, resgate de leads), presença (sites e páginas), conteúdo (artes, carrossel, motion) e gestão (CRM).
 
