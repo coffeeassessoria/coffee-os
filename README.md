@@ -41,7 +41,7 @@ Prefere que a IA faça tudo? Copie o texto de [INSTALAR.md](INSTALAR.md) e cole 
 | `/coffee:resgate-leads` | Missão de resgate de leads parados e nutrição mensal. |
 | `/coffee:objecoes` | Respostas às objeções com perguntas e mapa de objeções do negócio. |
 | `/coffee:proposta` | Proposta em 3 opções com preço calculado, condições e fechamento. |
-| `/coffee:instalar-sfx` | Baixa a biblioteca de efeitos sonoros e cria o catálogo para os vídeos motion. |
+| `/coffee:instalar-sfx` | Baixa a biblioteca de efeitos sonoros (pacotes .zip no Drive, listados em `sfx/manifesto.json`) e cria o catálogo para os vídeos motion. |
 
 As skills comerciais ficam em stand-by quando o negócio não tem vendas e ligam com `/coffee:comercial-ativar`.
 

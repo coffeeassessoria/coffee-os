@@ -1,0 +1,5 @@
+{
+  "versao": "1.0.0",
+  "descricao": "Pacotes da biblioteca Coffee SFX. Cada pacote é um .zip no Google Drive compartilhado como 'qualquer pessoa com o link'. Gere o sha256 com: python scripts/manifesto_sfx.py <pasta-dos-zips>",
+  "pacotes": []
+}
