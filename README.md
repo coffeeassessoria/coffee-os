@@ -34,9 +34,18 @@ Prefere que a IA faça tudo? Copie o texto de [INSTALAR.md](INSTALAR.md) e cole 
 | `/coffee:instalar` | Liga o sistema no negócio com uma entrevista guiada. |
 | `/coffee:abrir` | Abre o dia com foco e pendências comerciais. |
 | `/coffee:comercial-ativar` | Liga ou desliga o módulo comercial (fica em stand-by se o negócio não tem vendas). |
+| `/coffee:sdr` | Rotina do dia, funil em 7 etapas, ritual de sexta com as 5 taxas e reunião sem falta. |
+| `/coffee:atendimento` | Kit de atendimento por canal e resposta pronta para conversas reais. |
+| `/coffee:qualificar-lead` | Pontuação de 0 a 100, temperatura, categoria A a D e prazo de retorno. |
+| `/coffee:follow-up` | Cadência de prospecção (14 dias) e pós-proposta (D+2, D+4, D+7). |
+| `/coffee:resgate-leads` | Missão de resgate de leads parados e nutrição mensal. |
+| `/coffee:objecoes` | Respostas às objeções com perguntas e mapa de objeções do negócio. |
+| `/coffee:proposta` | Proposta em 3 opções com preço calculado, condições e fechamento. |
 | `/coffee:instalar-sfx` | Baixa a biblioteca de efeitos sonoros e cria o catálogo para os vídeos motion. |
 
-Próximos módulos: comercial (atendimento, SDR, follow-up, resgate de leads), presença (sites e páginas), conteúdo (artes, carrossel, motion) e gestão (CRM).
+As skills comerciais ficam em stand-by quando o negócio não tem vendas e ligam com `/coffee:comercial-ativar`.
+
+Próximos módulos: presença (sites e páginas), conteúdo (artes, carrossel, motion) e gestão (CRM).
 
 ## Codex
 

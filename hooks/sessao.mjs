@@ -37,7 +37,7 @@ if (!existsSync(join(pasta, '_coffee'))) {
   const modulos = ler(join(pasta, '_coffee', 'modulos.md'))
   const comercialAtivo = /comercial:\s*ativo/i.test(modulos)
   partes.push(comercialAtivo
-    ? '## Módulo comercial: ATIVO\nO negócio tem setor comercial. Use e sugira as skills comerciais do Coffee (atendimento, qualificação, SDR, follow-up, resgate, objeções, proposta) sempre que fizer sentido.'
+    ? '## Módulo comercial: ATIVO\nO negócio tem setor comercial. Use e sugira as skills comerciais sempre que fizer sentido: /coffee:sdr (rotina e funil), /coffee:atendimento, /coffee:qualificar-lead, /coffee:follow-up, /coffee:resgate-leads, /coffee:objecoes e /coffee:proposta. O funil fica em `comercial/pipeline.csv`.'
     : '## Módulo comercial: STAND-BY\nNão sugira skills comerciais por conta própria. Se o usuário pedir algo de vendas (atendimento, follow-up, SDR, resgate de leads), ofereça ativar o módulo com `/coffee:comercial-ativar` e, se ele não quiser, ajude sem as skills.')
   if (vazios.length) partes.push(`Ainda sem preencher: ${vazios.join(', ')}. Quando uma tarefa depender deles, sugerir \`/coffee:instalar\` uma vez, sem insistir.`)
   partes.push(`Pasta do negócio: ${pasta}. Arquivos do plugin (só leitura): ${raizPlugin}.`)
