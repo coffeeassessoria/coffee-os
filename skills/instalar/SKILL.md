@@ -49,6 +49,10 @@ Faça as perguntas em blocos, esperando cada resposta. Se o usuário não souber
 9. Quais objeções você mais escuta?
 10. Depois que você manda uma proposta e o cliente some, o que você faz hoje?
 
+**Módulo comercial** → `_coffee/modulos.md`
+- Pergunte: "Sua empresa tem alguém cuidando de vendas (você mesmo, um vendedor ou um SDR)?"
+- Se sim: grave `comercial: ativo` e faça as perguntas 8 a 10. Se não: grave `comercial: stand-by`, pule as perguntas 8 a 10 e diga que dá para ligar depois com `/coffee:comercial-ativar`.
+
 **Identidade** → `identidade/marca.md`
 11. Quais as cores e fontes da marca? Tem logo? (se tiver, peça para colocar em `identidade/`)
 

@@ -33,6 +33,7 @@ Prefere que a IA faça tudo? Copie o texto de [INSTALAR.md](INSTALAR.md) e cole 
 | Trava no git | Pede confirmação antes de comandos que apagam trabalho. |
 | `/coffee:instalar` | Liga o sistema no negócio com uma entrevista guiada. |
 | `/coffee:abrir` | Abre o dia com foco e pendências comerciais. |
+| `/coffee:comercial-ativar` | Liga ou desliga o módulo comercial (fica em stand-by se o negócio não tem vendas). |
 | `/coffee:instalar-sfx` | Baixa a biblioteca de efeitos sonoros e cria o catálogo para os vídeos motion. |
 
 Próximos módulos: comercial (atendimento, SDR, follow-up, resgate de leads), presença (sites e páginas), conteúdo (artes, carrossel, motion) e gestão (CRM).
