@@ -1,4 +1,4 @@
-// Coffee Hub OS: monta o contexto do início da sessão.
+// Coffee OS: monta o contexto do início da sessão.
 // Na pasta do negócio (tem _coffee/): Padrão Coffee + memória do negócio.
 // Fora dela: um aviso curto de que o /coffee:instalar existe.
 import { readFileSync, existsSync } from 'node:fs'
@@ -21,9 +21,9 @@ const MEMORIA = [
 let contexto
 if (!existsSync(join(pasta, '_coffee'))) {
   contexto = [
-    '# Coffee Hub OS',
-    `O plugin Coffee Hub OS está instalado, mas esta pasta (${pasta}) ainda não é um negócio Coffee: não tem \`_coffee/\`.`,
-    'Não mencionar o Coffee Hub OS por conta própria. Se o usuário pedir para usar aqui, rodar `/coffee:instalar`.',
+    '# Coffee OS',
+    `O plugin Coffee OS está instalado, mas esta pasta (${pasta}) ainda não é um negócio Coffee: não tem \`_coffee/\`.`,
+    'Não mencionar o Coffee OS por conta própria. Se o usuário pedir para usar aqui, rodar `/coffee:instalar`.',
   ].join('\n')
 } else {
   const partes = [ler(join(raizPlugin, 'padrao', 'PADRAO-COFFEE.md'))]

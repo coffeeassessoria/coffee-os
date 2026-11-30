@@ -1,13 +1,13 @@
 ---
 name: instalar
 description: >
-  Liga o Coffee Hub OS na pasta do negócio: cria a estrutura (_coffee/, identidade/, clientes/,
+  Liga o Coffee OS na pasta do negócio: cria a estrutura (_coffee/, identidade/, clientes/,
   entregas/, entradas/) e faz uma entrevista curta para preencher a memória do negócio, a voz,
   o foco, o processo comercial e a identidade visual. Use quando o usuário disser "instalar o
   Coffee", "primeiro setup", "liga o Coffee aqui" ou rodar /coffee:instalar.
 ---
 
-# /coffee:instalar: ligar o Coffee Hub OS no negócio
+# /coffee:instalar: ligar o Coffee OS no negócio
 
 Primeiro contato do cliente com o produto. Tem de ser rápido, sem termo técnico e sem falhar. Trate como uma conversa de diagnóstico comercial, não como formulário.
 
@@ -59,7 +59,7 @@ Se o usuário mandar uma mensagem real no passo 4, extraia dela o tom e as expre
 - Termine com uma mensagem curta:
 
 ```
-Coffee Hub OS ligado para [Nome do negócio].
+Coffee OS ligado para [Nome do negócio].
 Foco: [meta em uma frase]
 
 Experimente agora:

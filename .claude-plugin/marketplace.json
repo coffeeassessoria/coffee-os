@@ -1,7 +1,7 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
-  "name": "coffee-hub-os",
-  "description": "Coffee Hub OS: sistema operacional de vendas e marketing para o Claude Code.",
+  "name": "coffee-os",
+  "description": "Coffee OS: sistema operacional de vendas e marketing para o Claude Code.",
   "owner": { "name": "Coffee Assessoria" },
   "plugins": [
     {

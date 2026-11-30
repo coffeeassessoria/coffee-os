@@ -1,4 +1,4 @@
-# Coffee Hub OS
+# Coffee OS
 
 O sistema operacional de vendas e marketing da Coffee para o Claude Code (e Codex).
 
@@ -9,8 +9,8 @@ Você instala uma vez. Depois, em qualquer pasta que seja o seu negócio, o Clau
 No Claude Code, em qualquer pasta:
 
 ```
-/plugin marketplace add coffeeassessoria/coffee-hub-os
-/plugin install coffee@coffee-hub-os
+/plugin marketplace add coffeeassessoria/coffee-os
+/plugin install coffee@coffee-os
 ```
 
 Depois, numa pasta com o nome do seu negócio:

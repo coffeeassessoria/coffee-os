@@ -1,4 +1,4 @@
-// Coffee Hub OS: pede confirmação antes de comandos git que apagam trabalho.
+// Coffee OS: pede confirmação antes de comandos git que apagam trabalho.
 import { readFileSync } from 'node:fs'
 
 let entrada = {}
@@ -16,7 +16,7 @@ if (PERIGOSOS.some((regra) => regra.test(comando))) {
     hookSpecificOutput: {
       hookEventName: 'PreToolUse',
       permissionDecision: 'ask',
-      permissionDecisionReason: 'Coffee Hub OS: este comando git pode apagar trabalho. Confirme antes de rodar.',
+      permissionDecisionReason: 'Coffee OS: este comando git pode apagar trabalho. Confirme antes de rodar.',
     },
   }))
 }
