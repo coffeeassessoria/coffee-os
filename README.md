@@ -6,16 +6,16 @@ Você instala uma vez. Depois, em qualquer pasta que seja o seu negócio, o Clau
 
 ## Instalar
 
-**Primeira vez? Siga o [Guia de instalação passo a passo](docs/GUIA-INSTALACAO.md)** ou baixe a [versão em PDF](docs/Guia-Instalacao-Coffee-OS.pdf) (Windows e Mac, do zero, com solução de problemas).
+Depois da compra você recebe uma chave por e-mail. Abra o terminal e cole um comando:
 
-Já tem o Claude Code e o acesso ao repositório? No Claude Code, em qualquer pasta:
+- Windows (PowerShell): `irm <endereço do e-mail>/instalar.ps1 | iex`
+- Mac ou Linux: `curl -fsSL <endereço do e-mail>/instalar.sh | sh`
 
-```
-/plugin marketplace add coffeeassessoria/coffee-os
-/plugin install coffee@coffee-os
-```
+O instalador pede a chave, baixa o Coffee OS e liga o plugin no Claude Code. Para atualizar, rode o mesmo comando.
 
-Depois, numa pasta com o nome do seu negócio:
+A equipe e os testadores com acesso ao repositório privado podem seguir o [guia de instalação via GitHub](docs/GUIA-INSTALACAO.md) ou consultar a [versão em PDF](docs/Guia-Instalacao-Coffee-OS.pdf).
+
+Depois, numa pasta com o nome do seu negócio, digite no Claude Code:
 
 ```
 /coffee:instalar
@@ -28,6 +28,8 @@ Com pressa? Rode só `/coffee:abrir`: o Guia faz 3 perguntas e já começa a tra
 O Guia guarda o perfil e a agenda em SQLite (`_coffee/coffee.db`), com o SQLite que já vem no Node.js 22.13 ou mais novo. Nada para instalar.
 
 Prefere que a IA faça tudo? Copie o texto de [INSTALAR.md](INSTALAR.md) e cole na conversa.
+
+Venda, chaves e bloqueio de acesso (Stripe + Hostinger): veja [licenca/README.md](licenca/README.md).
 
 ## O que vem dentro
 
