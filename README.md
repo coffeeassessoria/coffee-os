@@ -21,6 +21,10 @@ Depois, numa pasta com o nome do seu negócio:
 
 Uma entrevista de 5 minutos preenche a memória do negócio. Pronto.
 
+Com pressa? Rode só `/coffee:abrir`: o Guia faz 3 perguntas e já começa a trabalhar. Na pasta do negócio os comandos também funcionam sem o prefixo (`/post`, `/zap`, `/abrir`...).
+
+O Guia guarda o perfil e a agenda em SQLite (`_coffee/coffee.db`), com o SQLite que já vem no Node.js 22.13 ou mais novo. Nada para instalar.
+
 Prefere que a IA faça tudo? Copie o texto de [INSTALAR.md](INSTALAR.md) e cole na conversa.
 
 ## O que vem dentro
@@ -32,7 +36,16 @@ Prefere que a IA faça tudo? Copie o texto de [INSTALAR.md](INSTALAR.md) e cole 
 | Identidade (`identidade/marca.md`) | Cores, fontes e logo aplicados em toda entrega visual. |
 | Trava no git | Pede confirmação antes de comandos que apagam trabalho. |
 | `/coffee:instalar` | Liga o sistema no negócio com uma entrevista guiada. |
-| `/coffee:abrir` | Abre o dia com foco e pendências comerciais. |
+| Guia (`comandos/guia.md`) | Quem não sabe comando fala do seu jeito ("quero um post para hoje") e o Guia responde com o comando certo montado, pronto para copiar, e pergunta "Posso gerar?". |
+| `/coffee:abrir` | Na primeira vez, boas-vindas do Guia com 3 perguntas (salvas em `_coffee/coffee.db`). Depois, abre o dia: posts de hoje, ofertas vencendo e a rotina da semana. |
+| `/coffee:planejamento` | Calendário do mês: 12 ideias, 12 artes sugeridas e ordem de postagem. |
+| `/coffee:carrossel` | 5 lâminas com Hook, Body e CTA, texto de cada lâmina e legenda. |
+| `/coffee:post` | Arte, legenda e mensagem de WhatsApp. |
+| `/coffee:campanha-ads` | Arte com preço grande, roteiro de vídeo de 30s e texto do anúncio. |
+| `/coffee:reels` | Roteiro de 30s: Hook 0-3s, Body 4-20s, CTA 21-30s. |
+| `/coffee:legenda` | 3 legendas: curta, média e de venda. |
+| `/coffee:zap` | Mensagem pronta para o WhatsApp, com chamada para comprar. |
+| `/coffee:ajuda` | Os 8 comandos do Guia com exemplo pronto. |
 | `/coffee:comercial-ativar` | Liga ou desliga o módulo comercial (fica em stand-by se o negócio não tem vendas). |
 | `/coffee:sdr` | Rotina do dia, funil em 7 etapas, ritual de sexta com as 5 taxas e reunião sem falta. |
 | `/coffee:atendimento` | Kit de atendimento por canal e resposta pronta para conversas reais. |
@@ -56,6 +69,7 @@ Copie `AGENTS.md` para a pasta do negócio. Ele faz o Codex seguir o mesmo padr�
 ```
 claude plugin validate .
 claude --plugin-dir .
+node --test
 ```
 
 Licença proprietária: veja `LICENSE`.
