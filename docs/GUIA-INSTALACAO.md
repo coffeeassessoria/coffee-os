@@ -11,7 +11,7 @@ Passo a passo para instalar o Coffee OS do zero, mesmo sem nunca ter usado progr
 | Item | Onde conseguir |
 |---|---|
 | Computador com Windows 10/11 ou macOS | — |
-| Plano pago do Claude (Pro ou Max) | [claude.ai](https://claude.ai), em Configurações > Plano |
+| Plano pago do Claude: **Pro** (a partir de ~US$ 20/mês), **Max** ou conta de API. **O plano grátis não inclui o Claude Code.** | [claude.ai](https://claude.ai), em Configurações > Plano |
 | Conta no GitHub (grátis) | [github.com/signup](https://github.com/signup) |
 | Acesso liberado ao Coffee OS | Envie o seu **nome de usuário do GitHub** para a Coffee. Você recebe um convite por e-mail: clique em **Aceitar convite**. |
 | Python (só para a biblioteca de sons) | Passo 4 |
