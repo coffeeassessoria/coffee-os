@@ -66,9 +66,13 @@ Se o usuário mandar uma mensagem real no passo 4, extraia dela o tom e as expre
 Coffee OS ligado para [Nome do negócio].
 Foco: [meta em uma frase]
 
-Experimente agora:
-• "Crie um script de atendimento para quem chega pelo WhatsApp"
-• "Monte a cadência de follow-up para as propostas desta semana"
-• "Faça um carrossel sobre [tema] com a minha marca"
+Experimente agora (fale do seu jeito, o Guia monta o comando):
+• "quero um post para hoje"
+• "quero planejar o mês"
+• "quero vender o combo da semana"
+Travou? Digite /ajuda para ver os 8 comandos.
 ```
+- Grave também o perfil do Guia (o que vende, para quem, meta do mês) com
+  `node --no-warnings "${CLAUDE_PLUGIN_ROOT}/scripts/coffee-db.mjs" perfil-salvar <vende|publico|meta_mes> "<resposta>"`,
+  usando as respostas 1, 2 e 6. Assim o /coffee:abrir não repete as perguntas.
 - Avise que a memória entra sozinha a partir da próxima conversa nesta pasta.
