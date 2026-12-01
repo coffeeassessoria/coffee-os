@@ -67,3 +67,14 @@ Corte para a proporção exata da peça pelo lado sem rosto nem mão. Corrija o 
 
 ## Armadilhas
 Erro de acesso da API às vezes passa sozinho: espere antes de mexer em chave. Imagem colada no chat pode não estar em disco: confira o arquivo antes de enviar. Foto gerada nunca passa por foto real de obra, evento ou resultado.
+
+## Ferramentas Coffee
+Em `${CLAUDE_PLUGIN_ROOT}/ferramentas/imagem/` (chave: `ferramentas/confere_chave.py` diz onde está, nunca mostra):
+| Ferramenta | Para quê |
+|---|---|
+| `gera_imagem.py --prompt-arquivo p.txt saida.png --ref ref1.jpg` | gera ou edita pela OpenAI; sem `--custo-ok` só mostra o pedido (pago) |
+| `gera_imagem.py "objeto" obj.png --objeto` | objeto isolado com fundo transparente |
+| `cor_da_marca.py foto.jpg saida.png --cor "#FF6B1A" --corte 1080x1440` | fundo na cor exata da marca, cortado na peça |
+| `recorte_verde.py foto-verde.jpg pessoa.png --sombra` | recorte de fundo verde, com sombra |
+| `acerta_tom.py aprovada.jpg editada.jpg saida.jpg` | devolve o tom da aprovada |
+Preços: `ferramentas/custos.md`.

@@ -41,3 +41,6 @@ PNG final + arquivo editável (Affinity, Canva, Figma ou HTML) com o mesmo nome,
 
 ## Ferramenta
 Qualquer uma serve: HTML renderizado para PNG (padrão, de graça), Affinity (se o usuário tiver e ligar o servidor MCP do app), Canva ou Figma por conector. Desenhar em HTML primeiro e montar a vencedora na ferramenta final funciona bem.
+
+## Ferramentas
+`ferramentas/arte/contraste.py arte.png regioes.json` mede o contraste de cada texto no PNG final; `ferramentas/arte/paleta.py` mede cores.

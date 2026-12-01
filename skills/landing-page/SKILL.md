@@ -74,3 +74,8 @@ Uma cor de destaque por bloco. **Nunca escassez inventada** (contador falso, "ú
 
 ## O que dá errado em silêncio
 Página em branco (conteúdo escondido esperando JS) · botão invisível (cor sobre cor) · CSS velho (cache) · arquivo com acento que não aparece · página velha no ar (a subida nunca aconteceu) · horário errado nas vendas (servidor em UTC: converta só ao mostrar) · imagem de compartilhamento com preço velho (preço escrito dentro da imagem).
+
+## Ferramentas Coffee
+- Modelo para começar: copie `${CLAUDE_PLUGIN_ROOT}/ferramentas/site/modelo/` (index, estilo, app.js à prova de falha, orcamento.php com SQLite, obrigado, privacidade). O que não usar, apague.
+- `node ferramentas/site/mede_lp.mjs http://127.0.0.1:8791/index.html --prints prints/` mede em 10 tamanhos.
+- `python ferramentas/site/previa_unica.py pasta/ previa.html` gera a prévia num HTML só e lista o que faltou trocar.

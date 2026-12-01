@@ -22,3 +22,6 @@ Siga o Padrão Coffee, `padrao/QUALIDADE.md` e `padrao/ARTE.md`.
 4. **Cliente sem identidade**: peça 3 a 5 referências de que ele gosta, extraia o que elas têm em comum e proponha 2 caminhos de identidade (paleta + fontes + uma arte de exemplo cada). O cliente escolhe.
 5. **Peça de teste**: faça uma arte simples seguindo o guia e mostre ao lado de uma arte antiga do cliente. Ajuste o guia com o retorno.
 6. Feche com 3 linhas: onde está o guia, o que ficou "a confirmar" e o próximo passo (ex.: /coffee:planejamento ou /coffee:carrossel).
+
+## Ferramentas Coffee
+`python "${CLAUDE_PLUGIN_ROOT}/ferramentas/arte/paleta.py" arte1.png arte2.png logo.png` mede as cores mais usadas.

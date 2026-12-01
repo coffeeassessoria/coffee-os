@@ -35,3 +35,7 @@ Siga o Padrão Coffee e `padrao/QUALIDADE.md`. **Publicar é decisão do usuári
 - Algo quebrou? Desfaça com a cópia do passo 2 antes de qualquer outra coisa e avise.
 - Valide no Search Console, no PageSpeed (LCP abaixo de 2,5 s, CLS abaixo de 0,1) e no teste de resultados avançados do Google.
 - Registre no `HISTORICO.md` e feche com `/coffee:entregar`.
+
+## Ferramentas Coffee
+- `python "${CLAUDE_PLUGIN_ROOT}/ferramentas/site/manifesto.py" pasta/ [--zip envio.zip]` lista o que é novo e o que mudou, na ordem certa, e monta o pacote; depois de publicar, `--gravar`.
+- `node "${CLAUDE_PLUGIN_ROOT}/ferramentas/site/confere_site.mjs" paginas.json antes.json` antes de subir e `... depois.json --comparar antes.json` depois.

@@ -53,3 +53,17 @@ Escolha os trechos com começo, meio e fim (proponha mais do que o necessário e
 
 ## Para finalizar no CapCut
 Entregue: os cortes (um arquivo curto por trecho, MP4 H.264 a 30 fps), a legenda em `.srt` com o texto revisado, a trilha e os efeitos com o segundo de cada um. Depois que o usuário exportar, confira e reduza o MP4.
+
+## Ferramentas Coffee
+Em `${CLAUDE_PLUGIN_ROOT}/ferramentas/video/` (rode com `python`, de qualquer pasta):
+| Ferramenta | Para quê |
+|---|---|
+| `transcreve.py video.mp4 --dica "nomes"` | fala em texto com tempo por palavra + `.srt` (Whisper local, grátis) |
+| `recomecos.py video.json --leitura folha.txt` | folha de leitura numerada com sugestões de recomeço |
+| `recomecos.py video.json --manual cortes.json --trechos trechos.json` | trechos que ficam, com os respiros cortados |
+| `sincroniza.py camera.mp4 tela.mp4` | atraso entre câmera e tela pelo som |
+| `corta.py camera.mp4 trechos.json cortes/ --tela tela.mp4 --desloc X` | um arquivo curto por trecho, câmera e tela juntas |
+| `quadros.py final.mp4 quadros/ --fundo "#101010"` | quadros para olhar + margem até a borda |
+| `mede_fala.py final.mp4 --comparar aprovado.mp4` | volume da fala, se já tem música, comparação com o aprovado |
+| `reduz.py final.mp4 [--ate-mb 9.5]` | versão leve para postar |
+Trocar trilha sem renderizar: `ferramentas/motion/finaliza.py video.mp4 novo-mix.wav`.

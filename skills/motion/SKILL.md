@@ -89,3 +89,14 @@ Efeitos: pop, cascata, varredura de cor por máscara, palavras que abrem espaço
 
 ## Checklist final
 Briefing aprovado; texto fechado; telas aprovadas; fotos coerentes; logo original; cenas aprovadas uma a uma; um elemento vira o próximo; nada congela; som amarrado à imagem. Entregue o MP4 em `entregas/motion-[nome]/` com o projeto editável ao lado.
+
+## Ferramentas Coffee
+Em `${CLAUDE_PLUGIN_ROOT}/ferramentas/motion/`:
+| Ferramenta | Para quê |
+|---|---|
+| `pico_quadro.py cues.json --fps 30` | onde cada efeito tem que começar para o pico cair no quadro certo |
+| `mede_movimento.py peca.mp4` | trechos parados |
+| `folha.py peca.mp4 folha.jpg` | folha de conferência para quem aprova |
+| `previa_720.py peca.mp4 --audio opcao-1.mp3` | prévia leve com cada opção de trilha, sem renderizar de novo |
+| `finaliza.py render.mp4 mix.wav` | entrega final com o áudio da mixagem, cor etiquetada e volume medido |
+Para o texto da tela e privacidade, extraia quadros com `ferramentas/video/quadros.py` e leia-os. Um render pesado por vez.

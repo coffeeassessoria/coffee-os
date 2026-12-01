@@ -32,3 +32,6 @@ Por campanha e por anúncio: investimento, impressões, cliques, CTR, CPC, resul
 3. **Fazer agora:** no máximo 3 ações (pausar, aumentar verba, trocar criativo), cada uma com o motivo em números.
 4. Ideias de novos criativos: ofereça /coffee:post ou /coffee:campanha-ads.
 Nenhuma mudança é feita na conta: o dono aplica.
+
+## Ferramenta Coffee
+`python "${CLAUDE_PLUGIN_ROOT}/ferramentas/ads/relatorio_ads.py" export.csv --cpl-alvo 25` lê a exportação do Meta ou do Google (português ou inglês) e já marca os alertas. Revise a leitura antes de entregar.
