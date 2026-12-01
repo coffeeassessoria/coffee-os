@@ -25,5 +25,17 @@ Para as 5 buscas mais importantes, veja quem aparece no topo e no mapa. Anote: n
 3. **GEO (respostas de IA):** página de perguntas frequentes com respostas diretas de 2 a 3 frases, dados concretos (preço a partir de, prazo, área atendida), nome do negócio escrito igual em todo lugar.
 4. **Conteúdo:** 8 pautas de artigo ou post respondendo as buscas de dúvida. Ofereça mandar para /coffee:planejamento.
 
-## 5. Entregar
+## 5. Se o plano inclui site novo ou refeito
+- **1 página = 1 intenção = 1 palavra principal.** Entregue o mapa do site (páginas, palavra de cada uma) antes de qualquer código.
+- Por página: 1 palavra principal, 5 secundárias, 10 de cauda longa. Negócio local: páginas por cidade ou bairro atendido.
+- URL limpa (`/implante-dentario-em-sinop-mt`), title de 50 a 60 caracteres, description de 140 a 155, H1 único com a palavra principal (e a cidade, se for local).
+- Primeiro parágrafo responde a busca em até 2 frases. H2 e H3 com as perguntas reais dos clientes. FAQ com marcação FAQPage.
+- Toda página de serviço linka para 2 páginas relacionadas. Chamada para ação no topo, meio e fim.
+- Canonical, Open Graph, JSON-LD (LocalBusiness com endereço, telefone e área atendida), `sitemap.xml` e `robots.txt`.
+- Imagens WebP com texto alternativo descritivo e largura e altura definidas.
+- **Nome, endereço e telefone idênticos** no site, no Google Perfil da Empresa e no rodapé.
+- Depoimentos só reais, com nome e cidade. Nunca copie texto de concorrente.
+- A página em si sai pela `/coffee:landing-page` e vai ao ar pela `/coffee:publicar-site`.
+
+## 6. Entregar
 Salve `entregas/seo-[data].md` com: resumo de 5 linhas, tabela de buscas, comparação com concorrentes, checklist das 4 frentes (marcável) e as 3 ações desta semana. Na conversa, mostre só o resumo e as 3 ações.
