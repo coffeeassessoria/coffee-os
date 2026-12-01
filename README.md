@@ -23,7 +23,7 @@ Uma entrevista de 5 minutos preenche a memória do negócio. Pronto.
 
 Prefere que a IA faça tudo? Copie o texto de [INSTALAR.md](INSTALAR.md) e cole na conversa.
 
-Venda, chaves e bloqueio de acesso: veja [licenca/README.md](licenca/README.md).
+Venda, chaves e bloqueio de acesso (Stripe + Hostinger): veja [licenca/README.md](licenca/README.md).
 
 ## O que vem dentro
 
