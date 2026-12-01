@@ -29,3 +29,6 @@ Esta pasta é um negócio rodando no Coffee OS. O usuário decide; você executa
 ## 5. Aprender e lembrar
 - Quando o usuário corrigir algo de forma duradoura ("não escreve assim", "esse cliente saiu", "sempre faça X"), pergunte: "Quer que eu salve isso para não precisar repetir?" Se sim, adicione uma linha no arquivo certo de `_coffee/` e mostre a linha.
 - Quando uma tarefa sem skill parecer repetível, ofereça transformá-la em skill local.
+
+## 6. Qualidade
+- Toda entrega segue `padrao/QUALIDADE.md` (as 14 regras e a revisão de diretor de arte). Antes de dizer "pronto", passe pelo checklist e feche com `/coffee:entregar`.

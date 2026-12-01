@@ -52,12 +52,40 @@ Transições que funcionam: ícone que voa e vira botão; modal que nasce do bot
 
 Efeitos: pop, cascata, varredura de cor por máscara, palavras que abrem espaço, foco por desfoque, digitação, skeleton com brilho, galeria em fita, rota que se desenha, logo em linha única que entrega ao vetor original.
 
+## Regras que mais pesam
+- **Nenhum corte parado**: a cena que sai avança e desfoca; a que entra chega grande e recua; a cor do fundo troca durante a transição. Nunca duas transições iguais seguidas.
+- **Voo grande só nas viradas** (abertura, virada principal, chamada final): no máximo um a cada 12 a 15 s e até 30% do tempo. Voo demais cansa.
+- **Fundo troca de cor a cada bloco**, e tudo troca junto (texto, destaque, contorno).
+- **Um objeto de contexto por frase**, realista e colorido pelo significado. Ícone plano nunca é o herói. Dinheiro aparece como cédula.
+- **Dupla tipográfica**: palavra de ligação fina e pequena, palavra-chave muito grossa e gigante. Uma animação de destaque por palavra-chave.
+- **Texto e logo nunca saem do gerador** de imagem ou vídeo: vão por cima, em código.
+- **Zona segura**: texto longe das bordas e dos botões do Reels (anúncio tem zona diferente do orgânico).
+- Identidade é do cliente: paleta, fontes e logo da ficha dele (`clientes/<nome>/marca.md`).
+- Pergunte numa mensagem só o que falta: duração, formato (orgânico ou anúncio), roteiro (ou escreva e mande aprovar), dados da oferta, voz, clima da trilha.
+
+## Com narração
+- **A linha do tempo é o áudio**: a imagem chega cerca de 0,2 s antes da voz.
+- Grave ou gere a locução inteira de uma vez (por partes, a voz muda de timbre). Voz paga só com preço e "sim".
+- A transcrição serve só para o tempo; o texto da tela vem do roteiro.
+
 ## Etapa 5: som (por último)
 - Trilha instrumental com BPM definido (130 a 135 para ritmo dinâmico), começando no trecho de maior energia e terminando junto com a logo. Use só trilhas com licença para uso comercial.
 - Efeitos da biblioteca Coffee SFX escolhidos por cena, com 2 ou 3 candidatos na timeline.
 - **Alinhe cada efeito pelo pico** (coluna "Pico em (s)" do catálogo), não pelo início do arquivo.
 - Digitação: 1 toque por letra que surge, variando levemente tom e volume.
 - Evite repetir o mesmo arquivo seguido.
+
+- **Som em toda peça** (efeitos + trilha), com a voz sempre acima da trilha, inclusive no alto-falante do celular.
+- **Trilha se aprova pelo ouvido**: mande 2 ou 3 opções já mixadas numa prévia leve (720) antes do final. Recomende uma; quem escolhe é o usuário.
+
+## Conferência medida (antes de dizer pronto)
+1. Quadros nas palavras principais e no meio de cada transição, **olhados**.
+2. Margens medidas e zona segura conferida.
+3. Nenhum trecho parado (compare quadros vizinhos).
+4. Volume: voz acima dos efeitos, trilha baixa sob a fala, pico de cada efeito no quadro certo.
+5. Texto da tela conferido por leitura (OCR): nenhum preço, data ou dado de outra oferta.
+6. Render final **um por vez**, em 1080; 4K só se pedirem. Confira o MP4 final, não só a prévia.
+7. Use o áudio da mixagem original na versão final (o áudio do MP4 renderizado pode sair levemente atrasado).
 
 ## Checklist final
 Briefing aprovado; texto fechado; telas aprovadas; fotos coerentes; logo original; cenas aprovadas uma a uma; um elemento vira o próximo; nada congela; som amarrado à imagem. Entregue o MP4 em `entregas/motion-[nome]/` com o projeto editável ao lado.
