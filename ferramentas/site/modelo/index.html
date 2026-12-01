@@ -1,0 +1,44 @@
+<!doctype html>
+<!-- Coffee OS: modelo de landing page. Propriedade da Coffee Assessoria.
+     Tudo entre [[ ]] é para trocar. Antes de publicar, rode previa_unica.py: ela lista o que faltou trocar.
+     Variante "serviço / orçamento": troque a dobra de oferta pelo formulário (form-orcamento abaixo). -->
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[[Título da página: 50 a 60 caracteres]]</title>
+<meta name="description" content="[[Descrição: 140 a 155 caracteres]]">
+<link rel="canonical" href="[[https://dominio.com.br/]]">
+<meta property="og:title" content="[[Título]]">
+<meta property="og:description" content="[[Descrição]]">
+<meta property="og:image" content="[[https://dominio.com.br/og.jpg]]">
+<link rel="stylesheet" href="estilo.css?v=1">
+<script src="app.js?v=1" defer></script>
+</head>
+<body>
+<header class="topo"><img src="[[logo.svg]]" alt="[[Nome do negócio]]" height="32"><a class="ja-comprei" href="[[/entrar]]">Já comprei</a></header>
+<main>
+  <section class="hero">
+    <h1>[[Título de até 3 linhas com a <em>parte-chave</em> em destaque]]</h1>
+    <p class="sub">[[Subtítulo de até 2 linhas]]</p>
+    <ul class="provas"><li>[[benefício real 1]]</li><li>[[benefício real 2]]</li><li>[[benefício real 3]]</li></ul>
+    <a class="botao" data-principal href="#oferta">[[Verbo + condição mais leve]]</a>
+    <p class="apoio">[[ou R$ X à vista no Pix]]</p>
+  </section>
+  <section class="revela"><h2>[[O problema em uma frase]]</h2></section>
+  <section class="revela"><h2>Como funciona</h2>
+    <ol class="passos"><li>[[Passo 1]]</li><li>[[Passo 2]]</li><li>[[Passo 3]]</li></ol></section>
+  <section class="revela"><h2>[[Prova: trabalho real]]</h2><!-- Sem prova real, apague esta seção inteira. --></section>
+  <section class="revela"><h2>[[Para quem é?]]</h2><ul><li>[[argumento 1]]</li><li>[[argumento 2]]</li><li>[[argumento 3]]</li></ul></section>
+  <section id="oferta" class="revela oferta"><h2>[[Oferta]]</h2>
+    <p class="preco">[[12x R$ 9,99]] <small>[[total R$ 119,88 ou R$ 99,90 à vista]]</small></p>
+    <a class="botao" href="[[link de pagamento ou https://wa.me/55DDDNUMERO?text=...]]">[[Quero agora]]</a>
+    <p class="garantia">[[Garantia: prazo e condição claros]]</p></section>
+  <section class="revela"><h2>Dúvidas</h2>
+    <details><summary>[[Pergunta 1]]</summary><p>[[Resposta]]</p></details>
+    <details><summary>Posso pedir reembolso?</summary><p>[[Sim, em até 7 dias da compra, conforme o Código de Defesa do Consumidor.]]</p></details></section>
+</main>
+<footer><a href="[[/entrar]]">Entrar na minha área</a> · <a href="termos.html">Termos</a> · <a href="privacidade.html">Privacidade</a></footer>
+<div class="barra-fixa" hidden><span>[[12x R$ 9,99]]</span><a class="botao" href="#oferta">[[Quero]]</a></div>
+</body>
+</html>

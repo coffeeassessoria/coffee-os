@@ -57,6 +57,26 @@ Prefere que a IA faça tudo? Copie o texto de [INSTALAR.md](INSTALAR.md) e cole 
 | `/coffee:objecoes` | Respostas às objeções com perguntas e mapa de objeções do negócio. |
 | `/coffee:proposta` | Proposta em 3 opções com preço calculado, condições e fechamento. |
 | `/coffee:instalar-sfx` | Baixa a biblioteca de efeitos sonoros (pacotes .zip no Drive, listados em `sfx/manifesto.json`) e cria o catálogo para os vídeos motion. |
+| `/coffee:novo-projeto` | Pasta do cliente com ficha completa (inclui "Nunca usar"), briefing e histórico. |
+| `/coffee:guia-visual` | Mede o que o cliente já publica e escreve o guia visual que toda arte segue. |
+| `/coffee:aprovar-post` | Fila de aprovação dos posts, um por vez. |
+| `/coffee:fotos-ia` | Fotos com IA: arte grátis pelo Claude ou a conta do próprio usuário (Gemini, OpenAI, Higgsfield, Kairogen). |
+| `/coffee:motion` | Vídeo motion em camadas, com som da Coffee SFX e conferência medida. |
+| `/coffee:edicao-video` | Corta erros, legenda, sincroniza aula gravada, cortes de live e reduz para postar. |
+| `/coffee:landing-page` | Site e landing page do briefing ao ar, na Hostinger. |
+| `/coffee:publicar-site` | QA e publicação com cópia de segurança e conferência antes e depois. |
+| `/coffee:seo` | Plano para aparecer no Google e nas IAs, e o mapa de SEO do site. |
+| `/coffee:trafego` | Gestão de Meta Ads e Google Ads: checagem, nomes, UTMs e rotina. |
+| `/coffee:relatorio-ads` | Relatório dos anúncios a partir da exportação do gerenciador. |
+| `/coffee:responder-avaliacoes` | Respostas para avaliações do Google por nota. |
+| `/coffee:email-profissional` | E-mails para cliente, fornecedor e cobrança. |
+| `/coffee:analisar-dados` | Análise de planilhas e exportações com conclusões em português simples. |
+| `/coffee:entregar` | Revisa pelo Padrão de Qualidade, organiza a pasta, LEIA-ME e histórico. |
+| `/coffee:atualizar` | Atualiza a memória do negócio. |
+| `/coffee:salvar` | Salva o trabalho no Git (envio só quando pedir). |
+| `/coffee:mapear-rotinas` | Transforma tarefas repetidas em skills do próprio negócio. |
+
+Agentes especialistas: `estrategista-seo`, `gestor-trafego` e `revisor-criativo`. Padrões de qualidade e de arte em `padrao/`.
 
 As skills comerciais ficam em stand-by quando o negócio não tem vendas e ligam com `/coffee:comercial-ativar`.
 

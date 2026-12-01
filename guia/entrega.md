@@ -14,6 +14,7 @@ Vale para /planejamento, /carrossel, /post, /campanha-ads, /reels, /legenda e /z
 - Texto (legenda, roteiro, mensagem) vai em `textos.md` nessa pasta e também na resposta.
 
 ## Arte
+- Siga `padrao/ARTE.md` (contraste, destaque, bordas, nada inventado) e, no fim, feche com `/coffee:entregar`.
 - Arquivo `arte.html` no tamanho 1080x1350 (feed) com as cores, fontes e logo de `identidade/marca.md`.
   Se a marca estiver vazia, use fundo claro, texto preto e uma cor de destaque, e diga que dá para
   trocar depois.

@@ -1,0 +1,20 @@
+/* Coffee OS: estilo base da landing page. Propriedade da Coffee Assessoria. Troque as cores pelas da marca. */
+:root{--fundo:[[#FFFCF7]];--texto:[[#0A0A0A]];--destaque:[[#FF6B1A]];--texto-no-destaque:[[#0A0A0A]];--fonte:[[Manrope]],system-ui,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--fundo);color:var(--texto);font:400 18px/1.55 var(--fonte)}
+main>section{padding:56px 20px;max-width:1080px;margin:auto}
+.topo{display:flex;justify-content:space-between;align-items:center;padding:14px 20px}
+.ja-comprei{font-size:14px;color:inherit;padding:12px 0}
+.hero h1{font-size:clamp(32px,7vw,64px);line-height:1.08;margin:0 0 12px}.hero h1 em{font-style:normal;color:var(--destaque)}
+.sub{font-size:clamp(18px,2.4vw,22px);margin:0 0 16px}.provas{padding-left:20px}
+.botao{display:inline-block;min-height:48px;padding:14px 26px;border-radius:12px;background:var(--destaque);color:var(--texto-no-destaque);font-weight:800;text-decoration:none}
+.apoio{font-size:15px;opacity:.8}.passos{counter-reset:p;padding-left:22px}
+.preco{font-size:clamp(28px,5vw,44px);font-weight:800}.preco small{display:block;font-size:16px;font-weight:400}
+details{border-top:1px solid #0002;padding:14px 0}summary{cursor:pointer;font-weight:700;min-height:44px}
+footer{padding:32px 20px;text-align:center;font-size:15px}footer a{color:inherit;display:inline-block;padding:12px 4px}
+.barra-fixa{position:fixed;left:0;right:0;bottom:0;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 16px;background:var(--fundo);box-shadow:0 -4px 16px #0002}
+.barra-fixa[hidden]{display:none}
+/* Revelar à prova de falha: só esconde quando o JS confirmou que pode animar (html.anima). */
+html.anima .revela:not(.visivel){opacity:0;transform:translateY(24px)}
+.revela{transition:opacity .6s ease,transform .6s ease}
+@media (prefers-reduced-motion:reduce){html.anima .revela{opacity:1!important;transform:none!important;transition:none}}
