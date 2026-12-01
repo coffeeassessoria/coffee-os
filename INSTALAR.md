@@ -10,10 +10,9 @@ Faça nesta ordem:
 1. Veja se este computador é Mac ou Windows e confira se existem: python3 (no Windows pode ser
    "py"), git e Node.js. Se faltar algum, me diga em português simples o que baixar e onde, e espere
    eu confirmar.
-2. Instale o plugin:
-   /plugin marketplace add coffeeassessoria/coffee-os
-   /plugin install coffee@coffee-os
-   (no Codex: copie o AGENTS.md do Coffee OS para esta pasta.)
+2. Peça para eu mesmo colar no terminal o comando de instalação do e-mail de compra (Windows:
+   "irm ... | iex" no PowerShell; Mac: "curl ... | sh" no Terminal). Eu digito a chave lá, nunca no
+   chat. Espere eu confirmar que terminou.
 3. Ligue o Coffee OS nesta pasta seguindo a skill /coffee:instalar (entrevista do negócio).
 4. Efeitos sonoros para os vídeos: siga a skill /coffee:instalar-sfx. Me diga quantos efeitos foram
    catalogados. Se o download falhar, pule: o kit funciona sem eles, e no resumo me diga como

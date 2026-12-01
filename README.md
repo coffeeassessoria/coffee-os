@@ -6,14 +6,14 @@ Você instala uma vez. Depois, em qualquer pasta que seja o seu negócio, o Clau
 
 ## Instalar
 
-No Claude Code, em qualquer pasta:
+Depois da compra você recebe uma chave por e-mail. Abra o terminal e cole um comando:
 
-```
-/plugin marketplace add coffeeassessoria/coffee-os
-/plugin install coffee@coffee-os
-```
+- Windows (PowerShell): `irm <endereço do e-mail>/instalar.ps1 | iex`
+- Mac ou Linux: `curl -fsSL <endereço do e-mail>/instalar.sh | sh`
 
-Depois, numa pasta com o nome do seu negócio:
+O instalador pede a chave, baixa o Coffee OS e liga o plugin no Claude Code. Para atualizar, rode o mesmo comando.
+
+Depois, numa pasta com o nome do seu negócio, digite no Claude Code:
 
 ```
 /coffee:instalar
@@ -22,6 +22,8 @@ Depois, numa pasta com o nome do seu negócio:
 Uma entrevista de 5 minutos preenche a memória do negócio. Pronto.
 
 Prefere que a IA faça tudo? Copie o texto de [INSTALAR.md](INSTALAR.md) e cole na conversa.
+
+Venda, chaves e bloqueio de acesso: veja [licenca/README.md](licenca/README.md).
 
 ## O que vem dentro
 
