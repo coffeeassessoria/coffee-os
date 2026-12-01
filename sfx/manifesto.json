@@ -1,5 +1,72 @@
 {
   "versao": "1.0.0",
   "descricao": "Cópia de distribuição. A fonte da verdade é o repositório coffeeassessoria/coffee-os-sfx (manifesto.json): edite lá e copie para cá a cada versão. Cada pacote é um .zip no Google Drive ('qualquer pessoa com o link: leitor').",
-  "pacotes": []
+  "pacotes": [
+    {
+      "nome": "coffee-sfx-1_risers",
+      "url": "https://drive.google.com/file/d/1YXQfTKVTHkuZJJzn6DlcZuGZXKOs9INS/view",
+      "sha256": "9defb2c4b3ef3dcb6e5b6fdcb4bdaa25ec2c508a3188b1afc45012bff863455b",
+      "mb": 9.6
+    },
+    {
+      "nome": "coffee-sfx-2_hits",
+      "url": "https://drive.google.com/file/d/1Xq490vHuaaiNbbaYx4oy6RrS_DCfhwFW/view",
+      "sha256": "0a358e3be21be6e8a799567300d35dc075c42653dfd1567a1cf6bdcc05135c07",
+      "mb": 8.1
+    },
+    {
+      "nome": "coffee-sfx-3_whooshes",
+      "url": "https://drive.google.com/file/d/1Y6Cz3dBGPIWiSIeDYCFmsfYxVSA-kVkM/view",
+      "sha256": "eac0cd9d16bdc29a15bdd97e1f52c11eadfacb37fd2071b35114eaca60ff00a8",
+      "mb": 15.4
+    },
+    {
+      "nome": "coffee-sfx-4_fastcuts",
+      "url": "https://drive.google.com/file/d/10i6loF0gjAyq0cKWkwkAoogsm2kaeD-M/view",
+      "sha256": "f66d8c2e8323a37788c2cddb96f8208119f55beea4ee5fba1c4d5820c82dbfb2",
+      "mb": 2.9
+    },
+    {
+      "nome": "coffee-sfx-5_bassdrops",
+      "url": "https://drive.google.com/file/d/1oPukxrehVURSvq34wFkW07M2M8ditOtm/view",
+      "sha256": "076f739bba65e857af45b0008ef9bd176c31017f977f5e8596fe22d78f45b625",
+      "mb": 6.1
+    },
+    {
+      "nome": "coffee-sfx-6_cameras",
+      "url": "https://drive.google.com/file/d/1Ro9GNpepL6tKLD65eM_kcfqEM30AKI3a/view",
+      "sha256": "ff6fae22cd7f2d60a49c7e40c1ff7c6974604b77bf6d99903cd135265852b1bb",
+      "mb": 5.9
+    },
+    {
+      "nome": "coffee-sfx-7_clicksbuttons",
+      "url": "https://drive.google.com/file/d/1gAMtGGtYQLE1fuOxzwbd-4Ofnuq-IbKW/view",
+      "sha256": "b74e148480faf6b091d5876dda05beae6a37a166fc72777df1c88c9fa174299b",
+      "mb": 1.4
+    },
+    {
+      "nome": "coffee-sfx-9_glitches",
+      "url": "https://drive.google.com/file/d/1V93_Lm-MGHqR8gct07VHyUiFb30BToUS/view",
+      "sha256": "41a99396d0c26b38424219005da75070b006c48f40126a0764f4186d07a7dd6f",
+      "mb": 1.4
+    },
+    {
+      "nome": "coffee-sfx-10_timelapses",
+      "url": "https://drive.google.com/file/d/1rWdvjD5m8Ixr4ZQaXiqZtbo3Kc69m1vp/view",
+      "sha256": "45f84fa160e8551f2d11c21f9efe54d983ac2dda6710ba361c71e21000cec7e5",
+      "mb": 6.8
+    },
+    {
+      "nome": "coffee-sfx-11_motion",
+      "url": "https://drive.google.com/file/d/1gBpMqvB7fx_a0Xe46_IVz0r4wBHR_g5B/view",
+      "sha256": "c4419fdbe7945116300b2043c71a474fd21b113aecf2908a04124456186c6972",
+      "mb": 69.1
+    },
+    {
+      "nome": "coffee-sfx-catalogo",
+      "url": "https://drive.google.com/file/d/1Y8YjvmFkwaBY0bKI8XsPQks6POY-9oJB/view",
+      "sha256": "f9a93b773ff23f390e1a7dd7abd673b9ea1c0af31dd78bc3a82cf9e47104e61c",
+      "mb": 0.04
+    }
+  ]
 }
