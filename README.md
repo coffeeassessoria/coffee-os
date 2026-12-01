@@ -6,7 +6,9 @@ Você instala uma vez. Depois, em qualquer pasta que seja o seu negócio, o Clau
 
 ## Instalar
 
-No Claude Code, em qualquer pasta:
+**Primeira vez? Siga o [Guia de instalação passo a passo](docs/GUIA-INSTALACAO.md)** (Windows e Mac, do zero, com solução de problemas).
+
+Já tem o Claude Code e o acesso ao repositório? No Claude Code, em qualquer pasta:
 
 ```
 /plugin marketplace add coffeeassessoria/coffee-os
