@@ -1,0 +1,251 @@
+{
+  "versao": 1,
+  "nota": "Fonte única dos comandos do Guia. O comandos/guia.md, o /ajuda, os atalhos da pasta e os testes leem daqui.",
+  "comandos": [
+    {
+      "id": "planejamento",
+      "forma": "/planejamento + ideia + finalidade",
+      "exemplo": "/planejamento cafeteria + atrair cliente no fim de semana + aumentar ticket",
+      "entrega": "calendário do mês com 12 ideias, 12 artes sugeridas e ordem de postagem",
+      "pergunta": "Posso montar o calendário do mês agora?",
+      "gatilhos": [
+        "planejar",
+        "planejamento",
+        "planeja",
+        "calendario",
+        "cronograma",
+        "organizar o mes",
+        "organizar a semana",
+        "mes inteiro"
+      ],
+      "fortes": [
+        "planejamento",
+        "planejar",
+        "calendario"
+      ],
+      "montar": "{texto}",
+      "padrao": "{vende} + {publico} + {meta}"
+    },
+    {
+      "id": "carrossel",
+      "forma": "/carrossel + tipo de conteúdo",
+      "exemplo": "/carrossel 5 motivos para tomar café da manhã aqui",
+      "entrega": "5 lâminas com Hook, Body e CTA, texto de cada lâmina e legenda",
+      "pergunta": "Posso gerar as 5 lâminas + legenda agora?",
+      "gatilhos": [
+        "carrossel",
+        "carrocel",
+        "ensinar",
+        "ensina",
+        "dicas",
+        "motivos",
+        "passo a passo",
+        "explicar"
+      ],
+      "fortes": [
+        "carrossel",
+        "carrocel"
+      ],
+      "montar": "{texto}",
+      "padrao": "5 motivos para escolher {vende}"
+    },
+    {
+      "id": "campanha-ads",
+      "forma": "/campanha-ads + o que anunciar",
+      "exemplo": "/campanha-ads lançamento do novo bolo de cenoura",
+      "entrega": "arte com preço grande, roteiro de vídeo de 30s (Hook, Body, CTA) e texto do anúncio",
+      "pergunta": "Posso gerar arte + roteiro + texto do anúncio agora?",
+      "gatilhos": [
+        "anuncio",
+        "anunciar",
+        "ads",
+        "impulsionar",
+        "impulsiona",
+        "trafego",
+        "patrocinado",
+        "lancamento",
+        "lancar"
+      ],
+      "fortes": [
+        "anuncio",
+        "anunciar",
+        "ads",
+        "impulsionar"
+      ],
+      "montar": "{texto}",
+      "padrao": "{vende}"
+    },
+    {
+      "id": "reels",
+      "forma": "/reels + ideia",
+      "exemplo": "/reels bastidores da cafeteria",
+      "entrega": "roteiro de 30s: Hook 0-3s, Body 4-20s, CTA 21-30s",
+      "pergunta": "Posso gerar o roteiro do reels agora?",
+      "gatilhos": [
+        "reels",
+        "reel",
+        "video",
+        "videos",
+        "roteiro",
+        "tiktok",
+        "gravar"
+      ],
+      "fortes": [
+        "reels",
+        "reel"
+      ],
+      "montar": "{texto}",
+      "padrao": "bastidores: como preparamos {vende}"
+    },
+    {
+      "id": "legenda",
+      "forma": "/legenda + foto",
+      "exemplo": "/legenda foto do latte art",
+      "entrega": "3 opções de legenda: curta, média e de venda",
+      "pergunta": "Posso gerar as 3 legendas agora?",
+      "gatilhos": [
+        "legenda",
+        "legendas",
+        "foto",
+        "fotos",
+        "imagem",
+        "texto da foto"
+      ],
+      "fortes": [
+        "legenda",
+        "legendas"
+      ],
+      "montar": "{texto}",
+      "padrao": "foto de {vende}"
+    },
+    {
+      "id": "zap",
+      "forma": "/zap + oferta",
+      "exemplo": "/zap combo da semana",
+      "entrega": "mensagem pronta para copiar e colar no WhatsApp, com chamada para comprar",
+      "pergunta": "Posso gerar a mensagem do zap agora?",
+      "pergunta_venda": "Posso gerar arte + legenda + zap agora?",
+      "gatilhos": [
+        "zap",
+        "whatsapp",
+        "whats",
+        "zapzap",
+        "lista de transmissao",
+        "mensagem",
+        "vender",
+        "vende",
+        "vendas",
+        "oferta",
+        "combo",
+        "promocao",
+        "promo"
+      ],
+      "fortes": [
+        "zap",
+        "whatsapp",
+        "whats"
+      ],
+      "montar": "{texto}",
+      "padrao": "oferta da semana: {vende}"
+    },
+    {
+      "id": "post",
+      "forma": "/post + conteúdo",
+      "exemplo": "/post promoção combo café + croissant R$19,90",
+      "entrega": "arte, legenda e mensagem de WhatsApp",
+      "pergunta": "Posso gerar arte + legenda + zap agora?",
+      "gatilhos": [
+        "post",
+        "postar",
+        "posts",
+        "postagem",
+        "publicar",
+        "publicacao",
+        "feed",
+        "story",
+        "stories",
+        "arte"
+      ],
+      "fortes": [
+        "post",
+        "postar",
+        "postagem"
+      ],
+      "montar": "{texto}",
+      "padrao": "oferta do dia: {vende}"
+    },
+    {
+      "id": "abrir",
+      "forma": "/abrir",
+      "exemplo": "/abrir",
+      "entrega": "o que fazer hoje, na ordem certa",
+      "pergunta": "Quer que eu abra o seu dia?",
+      "gatilhos": [
+        "abrir",
+        "bom dia",
+        "boa tarde",
+        "o que fazer hoje",
+        "o que eu faco hoje",
+        "por onde comeco",
+        "comecar o dia",
+        "o que tem hoje"
+      ],
+      "fortes": [
+        "abrir"
+      ],
+      "montar": "",
+      "padrao": ""
+    }
+  ],
+  "ajuda": {
+    "id": "ajuda",
+    "forma": "/ajuda",
+    "gatilhos": [
+      "ajuda",
+      "socorro",
+      "travei",
+      "travou",
+      "nao sei",
+      "comandos",
+      "o que voce faz",
+      "como funciona"
+    ]
+  },
+  "rotina": {
+    "1": {
+      "dia": "Segunda",
+      "tarefa": "planejar a semana",
+      "comando": "planejamento"
+    },
+    "2": {
+      "dia": "Terça",
+      "tarefa": "post do dia",
+      "comando": "post"
+    },
+    "3": {
+      "dia": "Quarta",
+      "tarefa": "ensinar algo",
+      "comando": "carrossel"
+    },
+    "4": {
+      "dia": "Quinta",
+      "tarefa": "anunciar",
+      "comando": "campanha-ads"
+    },
+    "5": {
+      "dia": "Sexta",
+      "tarefa": "revisar o que vendeu",
+      "comando": "resumo"
+    },
+    "6": {
+      "dia": "Sábado",
+      "tarefa": "oferta no zap",
+      "comando": "zap"
+    },
+    "0": {
+      "dia": "Domingo",
+      "tarefa": "descansar e adiantar a segunda",
+      "comando": "planejamento"
+    }
+  }
+}
