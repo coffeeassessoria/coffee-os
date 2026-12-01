@@ -35,7 +35,7 @@ ok(!verificar_assinatura_stripe($corpo, null, 'whsec_teste', $t) && !verificar_a
 // eventos
 $ev = fn($type, $o) => ['type' => $type, 'data' => ['object' => $o]];
 $a = decidir_evento($ev('checkout.session.completed', ['id' => 'cs_1', 'payment_status' => 'paid', 'customer_details' => ['email' => 'Eberlin@Ex.com'], 'payment_intent' => 'pi_1']));
-ok($a === ['tipo' => 'criar', 'email' => 'eberlin@ex.com', 'sessao' => 'cs_1', 'pagamento' => 'pi_1', 'assinatura' => null], 'compra paga vira criar');
+ok($a === ['tipo' => 'criar', 'email' => 'eberlin@ex.com', 'sessao' => 'cs_1', 'pagamento' => 'pi_1', 'assinatura' => null, 'cliente' => null], 'compra paga vira criar');
 ok(decidir_evento($ev('checkout.session.completed', ['id' => 'cs_2', 'payment_status' => 'unpaid', 'customer_details' => ['email' => 'a@b.co']])) === null, 'boleto pendente não cria');
 ok(decidir_evento($ev('charge.refunded', ['refunded' => false, 'payment_intent' => 'pi_1'])) === null, 'reembolso parcial não revoga');
 ok(decidir_evento($ev('charge.refunded', ['refunded' => true, 'payment_intent' => 'pi_1']))['motivo'] === 'reembolso', 'reembolso total revoga');
@@ -55,6 +55,29 @@ ok(ativar_licenca($chave, 'maquina-0003') === 'LIMITE_MAQUINAS', 'terceiro compu
 ok(ativar_licenca(gerar_chave(), 'maquina-0001') === 'CHAVE_INVALIDA', 'chave inexistente');
 ok(aplicar_acao(decidir_evento($ev('charge.refunded', ['refunded' => true, 'payment_intent' => 'pi_1']))) === ['revogadas' => 1], 'reembolso revoga');
 ok(ativar_licenca($chave, 'maquina-0001') === 'CHAVE_REVOGADA', 'chave revogada não ativa');
+
+// assinatura anual: sessão sem pagamento direto; reembolso acha a licença pelo cliente
+$anual = decidir_evento($ev('checkout.session.completed', ['id' => 'cs_anual', 'payment_status' => 'paid', 'customer_details' => ['email' => 'anual@ex.com'],
+    'payment_intent' => null, 'subscription' => 'sub_anual', 'customer' => 'cus_anual']));
+ok($anual['assinatura'] === 'sub_anual' && $anual['cliente'] === 'cus_anual' && $anual['pagamento'] === null, 'assinatura anual guarda assinatura e cliente');
+aplicar_acao($anual);
+$chaveAnual = gerar_chave();
+db()->prepare('UPDATE licencas SET chave_hash = ? WHERE stripe_sessao = ?')->execute([hash_chave($chaveAnual), 'cs_anual']);
+ok(ativar_licenca($chaveAnual, 'maquina-anual') === 'OK', 'licença anual ativa');
+ok(aplicar_acao(decidir_evento($ev('charge.refunded', ['refunded' => true, 'payment_intent' => 'pi_renova', 'customer' => 'cus_anual']))) === ['revogadas' => 1], 'reembolso da anuidade revoga pelo cliente');
+ok(ativar_licenca($chaveAnual, 'maquina-anual') === 'CHAVE_REVOGADA', 'anual revogada não ativa');
+aplicar_acao(['tipo' => 'criar', 'email' => 'b@ex.com', 'sessao' => 'cs_b', 'pagamento' => null, 'assinatura' => 'sub_b', 'cliente' => 'cus_b']);
+ok(aplicar_acao(decidir_evento($ev('customer.subscription.deleted', ['id' => 'sub_b']))) === ['revogadas' => 1], 'fim da assinatura revoga');
+
+// banco antigo (sem a coluna do cliente) é atualizado sozinho, sem perder licenças
+$dirVelho = "$tmp/velho"; mkdir($dirVelho);
+$velho = new PDO("sqlite:$dirVelho/l.sqlite");
+$velho->exec("CREATE TABLE licencas (id INTEGER PRIMARY KEY, chave_hash TEXT NOT NULL UNIQUE, email TEXT NOT NULL, status TEXT NOT NULL DEFAULT 'ativa', max_maquinas INTEGER NOT NULL DEFAULT 2, origem TEXT NOT NULL DEFAULT 'manual', stripe_sessao TEXT UNIQUE, stripe_pagamento TEXT, stripe_assinatura TEXT, email_enviado INTEGER NOT NULL DEFAULT 0, motivo_revogacao TEXT, criada_em TEXT NOT NULL, revogada_em TEXT); INSERT INTO licencas (chave_hash, email, criada_em) VALUES ('h', 'v@ex.com', 'x')");
+$velho = null;
+file_put_contents("$dirVelho/config.php", '<?php return ' . var_export(['banco' => "$dirVelho/l.sqlite"], true) . ';');
+$saida = shell_exec('COFFEE_LICENCA_CONFIG=' . escapeshellarg("$dirVelho/config.php") . ' ' . escapeshellarg(PHP_BINARY) . ' -r ' . escapeshellarg(
+    'require ' . var_export(__DIR__ . '/../hostinger/lib/nucleo.php', true) . '; echo implode(",", array_column(db()->query("PRAGMA table_info(licencas)")->fetchAll(), "name")), "|", db()->query("SELECT COUNT(*) FROM licencas")->fetchColumn();'));
+ok(str_contains((string) $saida, 'stripe_cliente') && str_ends_with(trim((string) $saida), '|1'), 'banco antigo ganha a coluna e mantém as licenças');
 
 // link de download
 $url = link_download('0.1.0', 1000);
