@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Guia de instalação do Coffee OS</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+@page{size:A4;margin:0}
+:root{--o:#FE6F27;--o6:#E25711;--o50:#FFF4EE;--o100:#FFE3D4;--ink:#0B0804;--g7:#3D4A5C;--g5:#5E718D;--g2:#D7DFE9;--g1:#F0F3F9;--sand:#FAF7F3;--red:#E84544;--red50:#FDEEEE;--grn:#3A852E;--grn50:#EFFAED}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,Arial,sans-serif;color:var(--ink);font-size:10.5pt;line-height:1.55;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:210mm;height:297mm;position:relative;overflow:hidden;page-break-after:always;padding:20mm 18mm 22mm}
+.page:last-child{page-break-after:auto}
+/* capa */
+.cover{background:var(--ink);color:#fff;padding:24mm 20mm;display:flex;flex-direction:column}
+.cover .glow{position:absolute;right:-60mm;top:-40mm;width:180mm;height:180mm;border-radius:50%;background:radial-gradient(circle,rgba(254,111,39,.55),rgba(254,111,39,0) 65%)}
+.cover .ring{position:absolute;right:-25mm;top:95mm;width:70mm;height:70mm;border-radius:50%;border:1.5px solid rgba(254,111,39,.35)}
+.logo{font-weight:800;font-size:15pt;letter-spacing:-.3px;position:relative}
+.logo b{color:var(--o)}
+.cover .tag{margin-top:auto;position:relative;display:inline-block;background:rgba(254,111,39,.15);color:var(--o);border:1px solid rgba(254,111,39,.4);border-radius:99px;padding:4px 12px;font-size:9pt;font-weight:700;letter-spacing:1px;text-transform:uppercase;width:max-content}
+.cover h1{position:relative;font-size:46pt;line-height:1.02;font-weight:800;letter-spacing:-1.5px;margin:8mm 0 6mm}
+.cover h1 span{color:var(--o)}
+.cover .lead{position:relative;font-size:13pt;color:#D7CFC7;max-width:135mm}
+.meta{position:relative;display:flex;gap:6mm;margin-top:12mm}
+.meta div{border-top:2px solid var(--o);padding-top:3mm;font-size:9pt;color:#B9AFA6;min-width:38mm}
+.meta strong{display:block;color:#fff;font-size:12pt}
+.cover .foot{position:relative;margin-top:16mm;font-size:8.5pt;color:#8A7F76}
+/* topo/rodapé internos */
+.hdr{display:flex;justify-content:space-between;align-items:center;font-size:8.5pt;color:var(--g5);border-bottom:1px solid var(--g2);padding-bottom:3mm;margin-bottom:8mm}
+.hdr .logo{font-size:10pt;color:var(--ink)}
+.pn{position:absolute;bottom:10mm;left:18mm;right:18mm;display:flex;justify-content:space-between;font-size:8pt;color:var(--g5)}
+h2{font-size:21pt;font-weight:800;letter-spacing:-.6px;line-height:1.15;margin-bottom:2mm}
+.sub{color:var(--g7);margin-bottom:7mm;font-size:11pt}
+h3{font-size:12pt;font-weight:800;margin:5mm 0 2.5mm}
+p{margin-bottom:2.5mm}
+/* passo */
+.step-h{display:flex;align-items:center;gap:5mm;margin-bottom:5mm}
+.num{width:16mm;height:16mm;border-radius:5mm;background:var(--o);color:#fff;font-weight:800;font-size:22pt;display:flex;align-items:center;justify-content:center;flex:none;box-shadow:0 6px 16px rgba(254,111,39,.3)}
+.step-h .k{font-size:8.5pt;font-weight:700;color:var(--o6);letter-spacing:1.2px;text-transform:uppercase}
+.step-h h2{margin:0}
+ol.s{list-style:none;counter-reset:s;margin:0 0 3mm}
+ol.s>li{counter-increment:s;position:relative;padding-left:9mm;margin-bottom:2mm}
+ol.s>li::before{content:counter(s);position:absolute;left:0;top:.5mm;width:6mm;height:6mm;border-radius:50%;background:var(--o50);border:1px solid var(--o100);color:var(--o6);font-weight:800;font-size:8.5pt;display:flex;align-items:center;justify-content:center}
+ul.b{margin:1.5mm 0 0 4mm}ul.b li{margin-bottom:1mm}
+/* comando */
+.cmd{background:var(--ink);border-radius:3mm;padding:3.2mm 4mm;margin:2mm 0 1mm;display:flex;align-items:center;gap:3mm}
+.cmd code{white-space:nowrap;font-family:'JetBrains Mono',Consolas,monospace;color:#FFE9DD;font-size:10pt;flex:1;word-break:break-all}
+.cmd .p{color:var(--o);font-family:'JetBrains Mono',monospace;font-weight:500}
+.cmd .c{font-size:7pt;font-weight:700;color:#8A7F76;text-transform:uppercase;letter-spacing:1px;flex:none}
+code.i{font-family:'JetBrains Mono',Consolas,monospace;background:var(--g1);border:1px solid var(--g2);border-radius:1.2mm;padding:.2mm 1.4mm;font-size:9pt}
+/* cards */
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:5mm}
+.card{border:1px solid var(--g2);border-radius:4mm;padding:5mm;background:#fff}
+.card.os{border-top:3px solid var(--o)}
+.card h4{font-size:11.5pt;font-weight:800;margin-bottom:3mm;display:flex;align-items:center;gap:2mm}
+.pill{font-size:7.5pt;font-weight:700;background:var(--o50);color:var(--o6);border-radius:99px;padding:.6mm 2.4mm;text-transform:uppercase;letter-spacing:.6px}
+.need{display:grid;grid-template-columns:1fr 1fr;gap:4mm;margin-bottom:6mm}
+.need .card{display:flex;gap:3.5mm;padding:4.5mm}
+.ck{width:7mm;height:7mm;border-radius:2mm;border:2px solid var(--o);flex:none;margin-top:.5mm}
+.need strong{display:block;font-size:10.5pt}
+.need span{font-size:9pt;color:var(--g7)}
+.ways{display:grid;grid-template-columns:repeat(3,1fr);gap:4mm;margin-bottom:5mm}
+.ways .card{padding:4.5mm}
+.ways strong{display:block;font-size:10.5pt;margin-bottom:1mm}
+.ways span{font-size:9pt;color:var(--g7)}
+.ways .rec{border:2px solid var(--o);background:var(--o50)}
+/* alertas */
+.alert{border-radius:3.5mm;padding:4mm 5mm;margin:4mm 0;display:flex;gap:3.5mm;font-size:10pt}
+.alert .ic{width:7mm;height:7mm;border-radius:50%;flex:none;display:flex;align-items:center;justify-content:center;font-weight:800;color:#fff;font-size:10pt}
+.alert.w{background:var(--o50);border:1px solid var(--o100)}.alert.w .ic{background:var(--o)}
+.alert.r{background:var(--red50);border:1px solid #F6B5B5}.alert.r .ic{background:var(--red)}
+.alert.g{background:var(--grn50);border:1px solid #BFF1B7}.alert.g .ic{background:var(--grn)}
+/* tabela */
+table{width:100%;border-collapse:separate;border-spacing:0;border:1px solid var(--g2);border-radius:3.5mm;overflow:hidden;font-size:9.5pt}
+th{background:var(--ink);color:#fff;text-align:left;padding:3mm 4mm;font-weight:700}
+td{padding:3mm 4mm;border-top:1px solid var(--g2);vertical-align:top}
+tr:nth-child(even) td{background:var(--sand)}
+td:first-child{font-weight:700;width:38%}
+.end{margin-top:7mm;background:var(--ink);color:#fff;border-radius:4mm;padding:6mm 7mm;display:flex;justify-content:space-between;align-items:center;gap:6mm}
+.end h3{margin:0 0 1mm;color:#fff;font-size:13pt}.end p{margin:0;color:#D7CFC7;font-size:9.5pt}
+.end .logo{font-size:13pt;color:#fff}
+.cvlogo{position:relative;height:30mm;width:auto;align-self:flex-start}.hl{display:flex;align-items:center;gap:2.2mm;font-size:10pt;color:var(--ink)}.hl img{height:6.5mm}</style></head><body>
+
+<!-- CAPA -->
+<section class="page cover">
+  <div class="glow"></div><div class="ring"></div>
+  <img class="cvlogo" src="../assets/marca/coffee-ia-logo-curta-fundo-escuro.png" alt="Coffee.IA">
+  <div class="tag">Guia do cliente</div>
+  <h1>Instale o<br><span>Coffee OS</span><br>do zero.</h1>
+  <p class="lead">O passo a passo completo para colocar o sistema operacional de vendas e marketing da Coffee para trabalhar no seu computador. Sem precisar saber programar.</p>
+  <div class="meta">
+    <div><strong>~20 minutos</strong>do início ao fim</div>
+    <div><strong>Windows e Mac</strong>no computador</div>
+    <div><strong>4 passos</strong>simples</div>
+  </div>
+  <p class="foot">Coffee Assessoria · Coffee OS v0.1 · Dezembro de 2026</p>
+</section>
+
+<!-- ANTES DE COMEÇAR -->
+<section class="page">
+  <div class="hdr"><span class="hl"><img src="../assets/marca/coffee-ia-simbolo.png" alt=""><b>Coffee OS</b></span><span>Guia de instalação</span></div>
+  <h2>Antes de começar</h2>
+  <p class="sub">Separe estes itens. Com eles em mãos, a instalação vai sem tropeço.</p>
+  <div class="need">
+    <div class="card"><div class="ck"></div><div><strong>Um computador</strong><span>Windows 10/11 ou macOS.</span></div></div>
+    <div class="card"><div class="ck"></div><div><strong>Plano pago do Claude</strong><span><b>Pro</b> (a partir de ~US$ 20/mês), <b>Max</b> ou conta de API. <b style="color:var(--red)">O plano grátis não inclui o Claude Code.</b> Assine em claude.ai &gt; Configurações &gt; Plano.</span></div></div>
+    <div class="card"><div class="ck"></div><div><strong>Conta no GitHub</strong><span>Grátis em github.com/signup.</span></div></div>
+    <div class="card"><div class="ck"></div><div><strong>Convite aceito</strong><span>Mande seu usuário do GitHub para a Coffee e clique em <b>Aceitar convite</b> no e-mail que chegar.</span></div></div>
+    <div class="card"><div class="ck"></div><div><strong>Python</strong><span>Só para a biblioteca de sons. Veja o Passo 4.</span></div></div>
+    <div class="card" style="background:var(--o50);border-color:var(--o100)"><div class="ck" style="background:var(--o)"></div><div><strong>Uns 20 minutos</strong><span>E um café, claro.</span></div></div>
+  </div>
+  <div class="alert r"><div class="ic">!</div><div><b>Só funciona no computador.</b> O Coffee OS não roda no app do Claude no celular nem no site claude.ai.</div></div>
+  <div class="alert w"><div class="ic">i</div><div><b>Por que o convite?</b> O Coffee OS é exclusivo para clientes e fica num repositório privado. Sem aceitar o convite do GitHub, a instalação dá erro de “repositório não encontrado”.</div></div>
+  <div class="alert g"><div class="ic">✓</div><div><b>Sua segurança vem primeiro.</b> O Coffee OS nunca pede senha, token ou chave na conversa. Logins acontecem só nas janelas oficiais do navegador.</div></div>
+  <div class="pn"><span>Coffee Assessoria</span><span>2</span></div>
+</section>
+
+<!-- PASSO 1 -->
+<section class="page">
+  <div class="hdr"><span class="hl"><img src="../assets/marca/coffee-ia-simbolo.png" alt=""><b>Coffee OS</b></span><span>Guia de instalação</span></div>
+  <div class="step-h"><div class="num">1</div><div><div class="k">Passo 1 de 4</div><h2>Instale o Claude Code</h2></div></div>
+  <p class="sub">O Claude Code é o programa onde o Coffee OS roda. Escolha <b>um</b> jeito de usar:</p>
+  <div class="ways">
+    <div class="card rec"><span class="pill">Mais fácil</span><strong style="margin-top:2mm">App do Claude</strong><span>Baixe em claude.ai/download, entre com sua conta, abra a aba <b>Code</b> e pule para o Passo 2.</span></div>
+    <div class="card"><strong>Terminal</strong><span>O jeito clássico. Siga os comandos abaixo para o seu sistema.</span></div>
+    <div class="card"><strong>VS Code</strong><span>Opcional, para quem já usa: instale a extensão “Claude Code”.</span></div>
+  </div>
+  <div style="display:grid;gap:4mm">
+    <div class="card os"><h4>Windows <span class="pill">Terminal</span></h4>
+      <ol class="s">
+        <li>Instale o <b>Git para Windows</b> em git-scm.com/download/win. Clique em “Next” em tudo.</li>
+        <li>Abra o <b>PowerShell</b>: tecla Windows, digite <code class="i">PowerShell</code> e Enter.</li>
+        <li>Cole este comando e dê Enter:
+          <div class="cmd"><span class="p">&gt;</span><code>irm https://claude.ai/install.ps1 | iex</code></div></li>
+        <li>Feche, abra o PowerShell de novo e digite <code class="i">claude</code>. Na primeira vez, o navegador abre para você entrar na sua conta.</li>
+      </ol></div>
+    <div class="card os"><h4>Mac <span class="pill">Terminal</span></h4>
+      <ol class="s">
+        <li>Abra o <b>Terminal</b>: Cmd + Espaço, digite <code class="i">Terminal</code> e Enter.</li>
+        <li>Cole este comando e dê Enter:
+          <div class="cmd"><span class="p">$</span><code>curl -fsSL https://claude.ai/install.sh | bash</code></div></li>
+        <li>Feche, abra o Terminal de novo e digite <code class="i">claude</code>. Na primeira vez, o navegador abre para você entrar na sua conta.</li>
+        <li>Se o Mac oferecer as “ferramentas de linha de comando”, clique em <b>Instalar</b>.</li>
+      </ol></div>
+  </div>
+  <div class="pn"><span>Coffee Assessoria</span><span>3</span></div>
+</section>
+
+<!-- PASSOS 2 e 3 -->
+<section class="page">
+  <div class="hdr"><span class="hl"><img src="../assets/marca/coffee-ia-simbolo.png" alt=""><b>Coffee OS</b></span><span>Guia de instalação</span></div>
+  <div class="step-h"><div class="num">2</div><div><div class="k">Passo 2 de 4</div><h2>Instale o Coffee OS</h2></div></div>
+  <p>Dentro do Claude Code, digite um comando por vez:</p>
+  <div class="cmd"><span class="p">›</span><code>/plugin marketplace add coffeeassessoria/coffee-os</code><span class="c">1º</span></div>
+  <div class="cmd"><span class="p">›</span><code>/plugin install coffee@coffee-os</code><span class="c">2º</span></div>
+  <div class="alert w"><div class="ic">i</div><div>Na primeira vez, pode abrir uma janela do navegador pedindo para <b>entrar no GitHub</b>. Entre com a conta que recebeu o convite e autorize. É normal e acontece uma vez só. Depois, feche e abra o Claude Code.</div></div>
+
+  <div class="step-h" style="margin-top:9mm"><div class="num">3</div><div><div class="k">Passo 3 de 4</div><h2>Ligue no seu negócio</h2></div></div>
+  <ol class="s">
+    <li>Crie uma pasta com o nome do seu negócio, por exemplo <code class="i">Documentos\Minha Empresa</code>.</li>
+    <li>Abra o Claude Code <b>nessa pasta</b>.
+      <ul class="b"><li><b>No app:</b> escolha a pasta ao abrir a aba Code.</li>
+      <li><b>No terminal:</b> digite <code class="i">cd </code> (com espaço), arraste a pasta para a janela, dê Enter e digite <code class="i">claude</code>.</li></ul></li>
+    <li>Digite:
+      <div class="cmd"><span class="p">›</span><code>/coffee:instalar</code></div></li>
+    <li>Responda à entrevista de 5 minutos: o que você vende, para quem, como você fala e a meta do mês. Tem equipe de vendas? Responda <b>sim</b> no módulo comercial.</li>
+  </ol>
+  <div class="alert g"><div class="ic">✓</div><div><b>Pronto!</b> Toda vez que abrir o Claude Code nessa pasta, ele já sabe quem você é. Para começar o dia, digite <code class="i">/coffee:abrir</code>.</div></div>
+  <div class="pn"><span>Coffee Assessoria</span><span>4</span></div>
+</section>
+
+<!-- PASSO 4 + PROBLEMAS -->
+<section class="page">
+  <div class="hdr"><span class="hl"><img src="../assets/marca/coffee-ia-simbolo.png" alt=""><b>Coffee OS</b></span><span>Guia de instalação</span></div>
+  <div class="step-h"><div class="num">4</div><div><div class="k">Passo 4 de 4 · opcional</div><h2>Baixe a biblioteca de sons</h2></div></div>
+  <p>São os efeitos sonoros usados nos vídeos motion (cerca de 130 MB).</p>
+  <div class="grid2" style="margin:3mm 0">
+    <div class="card"><h4>Windows</h4><p style="margin:0;font-size:9.5pt">No PowerShell, digite <code class="i">py --version</code>. Se der erro, instale o Python pela <b>Microsoft Store</b> (busque “Python 3.12”) ou em python.org. No site, marque <b>“Add python.exe to PATH”</b>.</p></div>
+    <div class="card"><h4>Mac</h4><p style="margin:0;font-size:9.5pt">No Terminal, digite <code class="i">python3 --version</code>. Se o Mac pedir para instalar, aceite.</p></div>
+  </div>
+  <p>Depois, no Claude Code:</p>
+  <div class="cmd"><span class="p">›</span><code>/coffee:instalar-sfx</code></div>
+  <p style="font-size:9.5pt;color:var(--g7)">Os sons ficam em <code class="i">Documentos/coffee-os/sfx</code>, com um catálogo pronto.</p>
+
+  <div class="alert g" style="margin-top:6mm"><div class="ic">✓</div><div><b>Tudo instalado.</b> Agora é usar: abra a pasta do seu negócio e digite <code class="i">/coffee:abrir</code> para começar o dia.</div></div>
+  <div class="pn"><span>Coffee Assessoria</span><span>5</span></div>
+</section>
+
+<section class="page">
+  <div class="hdr"><span class="hl"><img src="../assets/marca/coffee-ia-simbolo.png" alt=""><b>Coffee OS</b></span><span>Guia de instalação</span></div>
+  <h2>Deu problema?</h2>
+  <p class="sub">Os erros mais comuns e como resolver cada um em 1 minuto.</p>
+  <table>
+    <tr><th>O que aparece</th><th>O que fazer</th></tr>
+    <tr><td>“repository not found”</td><td>Aceite o convite do GitHub ou confira se entrou com a conta certa.</td></tr>
+    <tr><td>“claude não é reconhecido”</td><td>Feche e abra o terminal. Se continuar, reinicie o computador.</td></tr>
+    <tr><td>Windows pede o Git</td><td>Instale o Git para Windows (Passo 1) e abra o terminal de novo.</td></tr>
+    <tr><td>Comandos /coffee não aparecem</td><td>Rode <code class="i">/plugin</code>, confira se “coffee” está ativado e reabra o Claude Code.</td></tr>
+    <tr><td>“Não é um negócio Coffee”</td><td>Abra o Claude Code na pasta do negócio ou rode <code class="i">/coffee:instalar</code>.</td></tr>
+    <tr><td>Sons: falha no download</td><td>Limite de downloads do dia. Tente mais tarde; ele baixa só o que faltou.</td></tr>
+    <tr><td>Pediu senha ou chave</td><td><b>Nunca</b> digite senhas na conversa. O Coffee OS não pede isso.</td></tr>
+  </table>
+  <p style="font-size:9pt;color:var(--g7);margin-top:3mm"><b>Atualizar:</b> digite <code class="i">/plugin</code>, vá em Marketplaces &gt; coffee-os &gt; atualizar, e reabra o Claude Code.</p>
+  <div class="end"><div><h3>Travou em algum passo?</h3><p>Fale com a Coffee e diga em qual passo parou. Um print da tela ajuda muito.</p></div><img src="../assets/marca/coffee-ia-logo-curta-fundo-escuro.png" alt="Coffee.IA" style="height:17mm"></div>
+  <div class="pn"><span>Coffee Assessoria</span><span>6</span></div>
+</section>
+</body></html>
