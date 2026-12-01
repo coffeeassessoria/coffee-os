@@ -8,7 +8,7 @@ Ferramentas originais do Coffee OS, propriedade da Coffee Assessoria. Rodam no W
 | `comum.py`, `confere_chave.py`, `custos.md` | achar o ffmpeg, um trabalho pesado por vez, chave sem nunca imprimir, o que é pago |
 | `video/` | transcrever, recomeços, sincronizar, cortar, quadros, reduzir, medir a fala |
 | `motion/` | pico do efeito no quadro, trechos parados, folha de conferência, prévia 720, entrega final |
-| `imagem/` | gerar e editar pela OpenAI (pago), cor da marca, recorte de fundo verde, acerto de tom |
+| `imagem/` | gerar e editar com a chave do próprio usuário (OpenAI ou Gemini), guia para conectar (`CONECTAR.md`), cor da marca, recorte de fundo verde, acerto de tom |
 | `arte/` | contraste medido no PNG, paleta do cliente |
 | `site/` | medir a landing page, conferir o site antes e depois, manifesto de publicação, prévia única, modelo de página |
 | `ads/` | relatório de anúncios a partir do CSV do Meta ou do Google |

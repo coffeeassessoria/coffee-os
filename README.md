@@ -58,7 +58,7 @@ Prefere que a IA faça tudo? Copie o texto de [INSTALAR.md](INSTALAR.md) e cole 
 | `/coffee:novo-projeto` | Pasta do cliente com ficha completa (inclui "Nunca usar"), briefing e histórico. |
 | `/coffee:guia-visual` | Mede o que o cliente já publica e escreve o guia visual que toda arte segue. |
 | `/coffee:aprovar-post` | Fila de aprovação dos posts, um por vez. |
-| `/coffee:fotos-ia` | Fotos e objetos com IA, fiéis à pessoa (pago, com preço antes). |
+| `/coffee:fotos-ia` | Fotos com IA: arte grátis pelo Claude ou a conta do próprio usuário (Gemini, OpenAI, Higgsfield, Kairogen). |
 | `/coffee:motion` | Vídeo motion em camadas, com som da Coffee SFX e conferência medida. |
 | `/coffee:edicao-video` | Corta erros, legenda, sincroniza aula gravada, cortes de live e reduz para postar. |
 | `/coffee:landing-page` | Site e landing page do briefing ao ar, na Hostinger. |

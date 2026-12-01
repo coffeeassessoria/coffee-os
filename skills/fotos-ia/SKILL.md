@@ -12,8 +12,15 @@ description: >
 
 Siga o Padrão Coffee e `padrao/QUALIDADE.md`. Prompt em inglês (o modelo entende melhor); conversa em português.
 
+## 0. Escolha o caminho com o usuário
+O Coffee OS **nunca gera imagem com conta ou crédito da Coffee**. Quando pedirem imagem, ofereça nesta ordem:
+1. **Sem gastar nada**: o próprio Claude monta a arte em HTML ou SVG, com ícones, formas, tipografia e as fotos reais do usuário (recorte, cor da marca, sombra). Resolve a maioria dos posts.
+2. **Chave do próprio usuário** (Google Gemini ou OpenAI): a ferramenta `gera_imagem.py` gera com a conta dele.
+3. **Conector no Claude** (Higgsfield ou Kairogen): o usuário conecta a conta dele em Configurações > Conectores e você pede por lá, mostrando o custo em créditos antes.
+Se ele ainda não tem nenhum conectado, mostre o passo a passo de `${CLAUDE_PLUGIN_ROOT}/ferramentas/imagem/CONECTAR.md` (com as dicas de melhor resultado) e siga pelo caminho 1 enquanto isso.
+
 ## Antes de tudo
-- **É pago**, na conta do usuário (OpenAI ou Google, o que ele tiver configurado). Diga o preço estimado e espere o "sim". Nunca peça a chave no chat; se faltar, diga onde o usuário configura sozinho.
+- **É pago na conta do usuário.** Diga que existe custo, mande conferir o preço na página do provedor e espere o "sim". Nunca invente preço. Nunca peça a chave no chat.
 - **Foto de pessoa real só com autorização dela.** Nunca foto de terceiro sem consentimento, nunca para enganar (documento, flagrante, depoimento falso), nunca como registro de algo que aconteceu (obra, evento, antes e depois).
 - **Foto aprovada vale mais que foto nova.** Confira a pasta do cliente e a lista "Nunca usar" do `CLIENTE.md` primeiro. Quer só trocar roupa ou óculos? Edite a aprovada.
 
@@ -72,7 +79,7 @@ Erro de acesso da API às vezes passa sozinho: espere antes de mexer em chave. I
 Em `${CLAUDE_PLUGIN_ROOT}/ferramentas/imagem/` (chave: `ferramentas/confere_chave.py` diz onde está, nunca mostra):
 | Ferramenta | Para quê |
 |---|---|
-| `gera_imagem.py --prompt-arquivo p.txt saida.png --ref ref1.jpg` | gera ou edita pela OpenAI; sem `--custo-ok` só mostra o pedido (pago) |
+| `gera_imagem.py --prompt-arquivo p.txt saida.png --ref ref1.jpg [--provedor gemini]` | gera ou edita com a chave do usuário (OpenAI ou Gemini); sem `--custo-ok` só mostra o pedido |
 | `gera_imagem.py "objeto" obj.png --objeto` | objeto isolado com fundo transparente |
 | `cor_da_marca.py foto.jpg saida.png --cor "#FF6B1A" --corte 1080x1440` | fundo na cor exata da marca, cortado na peça |
 | `recorte_verde.py foto-verde.jpg pessoa.png --sombra` | recorte de fundo verde, com sombra |
