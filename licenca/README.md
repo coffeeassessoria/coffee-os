@@ -27,6 +27,17 @@ Limite honesto: quem já instalou continua com os arquivos no computador.
 3. Stripe > Desenvolvedores > Webhooks: endereço `https://coffeeassessoria.com.br/licenca/stripe.php`, eventos
    `checkout.session.completed`, `checkout.session.async_payment_succeeded`, `charge.refunded`,
    `charge.dispute.created`, `customer.subscription.deleted`. O `whsec_...` gerado vai no `config.php`.
+4. Stripe > Catálogo de produtos > Adicionar produto: nome `Coffee OS`, preço **recorrente**, R$ 497,00, cobrança **anual**.
+   Depois, no produto, crie um **Link de pagamento** e ative "Coletar endereço de e-mail" (vem por padrão).
+   Esse link vai no botão de compra da página de vendas.
+
+## Assinatura anual (R$ 497,00 por ano)
+- A licença vale enquanto a assinatura estiver ativa. O Stripe cobra sozinho todo ano, sem o cliente refazer nada.
+- Cliente cancelou: a chave continua até o fim do ano pago. Quando o Stripe encerra a assinatura
+  (`customer.subscription.deleted`), a chave é bloqueada.
+- Renovação não paga: o Stripe tenta de novo e, se não conseguir, encerra a assinatura e a chave é bloqueada.
+  Ajuste em Stripe > Configurações > Faturamento > Assinaturas e e-mails > "Cancelar a assinatura" após as tentativas.
+- Reembolso total ou contestação bloqueiam na hora (pela cobrança ou, na assinatura, pelo cliente do Stripe).
 
 ## Comandos do dia a dia (SSH da Hostinger, dentro de public_html/licenca/lib)
 ```

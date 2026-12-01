@@ -70,6 +70,7 @@ function db(): PDO
           stripe_sessao TEXT UNIQUE,
           stripe_pagamento TEXT,
           stripe_assinatura TEXT,
+          stripe_cliente TEXT,
           email_enviado INTEGER NOT NULL DEFAULT 0,
           motivo_revogacao TEXT,
           criada_em TEXT NOT NULL,
@@ -86,6 +87,11 @@ function db(): PDO
           PRIMARY KEY (licenca_id, maquina)
         );
         SQL);
+    $colunas = array_column($p->query('PRAGMA table_info(licencas)')->fetchAll(), 'name');
+    if (!in_array('stripe_cliente', $colunas, true)) { // banco criado antes da assinatura anual
+        $p->exec('ALTER TABLE licencas ADD COLUMN stripe_cliente TEXT');
+    }
+    $p->exec('CREATE INDEX IF NOT EXISTS licencas_cliente ON licencas (stripe_cliente)');
     return $p;
 }
 
@@ -97,10 +103,10 @@ function agora(): string
 function criar_licenca(string $email, string $origem, array $stripe = [], ?int $maquinas = null): array
 {
     $chave = gerar_chave();
-    $st = db()->prepare('INSERT INTO licencas (chave_hash, email, origem, max_maquinas, stripe_sessao, stripe_pagamento, stripe_assinatura, criada_em)
-                         VALUES (?, ?, ?, ?, ?, ?, ?, ?)');
+    $st = db()->prepare('INSERT INTO licencas (chave_hash, email, origem, max_maquinas, stripe_sessao, stripe_pagamento, stripe_assinatura, stripe_cliente, criada_em)
+                         VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)');
     $st->execute([hash_chave($chave), strtolower($email), $origem, $maquinas ?? (int) (cfg('max_maquinas') ?? 2),
-        $stripe['sessao'] ?? null, $stripe['pagamento'] ?? null, $stripe['assinatura'] ?? null, agora()]);
+        $stripe['sessao'] ?? null, $stripe['pagamento'] ?? null, $stripe['assinatura'] ?? null, $stripe['cliente'] ?? null, agora()]);
     return ['id' => (int) db()->lastInsertId(), 'chave' => $chave];
 }
 
@@ -142,7 +148,7 @@ function ativar_licenca(string $chave, string $maquina): string
 
 function revogar(string $campo, string $valor, string $motivo): int
 {
-    if (!in_array($campo, ['stripe_pagamento', 'stripe_assinatura', 'email'], true)) {
+    if (!in_array($campo, ['stripe_pagamento', 'stripe_assinatura', 'stripe_cliente', 'email'], true)) {
         throw new InvalidArgumentException('campo');
     }
     $st = db()->prepare("UPDATE licencas SET status = 'revogada', revogada_em = ?, motivo_revogacao = ? WHERE $campo = ? AND status = 'ativa'");
@@ -189,10 +195,14 @@ function decidir_evento(array $ev): ?array
             $email = $o['customer_details']['email'] ?? $o['customer_email'] ?? null;
             if (!is_string($email) || !filter_var($email, FILTER_VALIDATE_EMAIL) || empty($o['id'])) return null;
             return ['tipo' => 'criar', 'email' => strtolower($email), 'sessao' => (string) $o['id'],
-                'pagamento' => _id($o['payment_intent'] ?? null), 'assinatura' => _id($o['subscription'] ?? null)];
+                'pagamento' => _id($o['payment_intent'] ?? null), 'assinatura' => _id($o['subscription'] ?? null),
+                'cliente' => _id($o['customer'] ?? null)];
         case 'charge.refunded':
-            if (empty($o['refunded']) || !_id($o['payment_intent'] ?? null)) return null; // só reembolso total
-            return ['tipo' => 'revogar', 'campo' => 'stripe_pagamento', 'valor' => _id($o['payment_intent']), 'motivo' => 'reembolso'];
+            // Só reembolso total. Na assinatura anual o pagamento não fica na sessão do checkout,
+            // então o cliente do Stripe serve de segunda referência.
+            if (empty($o['refunded']) || !_id($o['payment_intent'] ?? null)) return null;
+            return ['tipo' => 'revogar', 'campo' => 'stripe_pagamento', 'valor' => _id($o['payment_intent']), 'motivo' => 'reembolso',
+                'cliente' => _id($o['customer'] ?? null)];
         case 'charge.dispute.created':
             if (!_id($o['payment_intent'] ?? null)) return null;
             return ['tipo' => 'revogar', 'campo' => 'stripe_pagamento', 'valor' => _id($o['payment_intent']), 'motivo' => 'contestacao'];
@@ -206,7 +216,9 @@ function decidir_evento(array $ev): ?array
 function aplicar_acao(array $a): array
 {
     if ($a['tipo'] === 'revogar') {
-        return ['revogadas' => revogar($a['campo'], $a['valor'], $a['motivo'])];
+        $n = revogar($a['campo'], $a['valor'], $a['motivo']);
+        if ($n === 0 && !empty($a['cliente'])) $n = revogar('stripe_cliente', $a['cliente'], $a['motivo']);
+        return ['revogadas' => $n];
     }
     $st = db()->prepare('SELECT id FROM licencas WHERE stripe_sessao = ?');
     $st->execute([$a['sessao']]);
@@ -257,7 +269,7 @@ function enviar_chave(string $para, string $chave): bool
         . '<p><b>Para instalar</b>, abra o terminal e cole um comando:</p>'
         . '<p>Windows (PowerShell):<br><code>irm ' . $base . '/instalar.ps1 | iex</code></p>'
         . '<p>Mac ou Linux (Terminal):<br><code>curl -fsSL ' . $base . '/instalar.sh | sh</code></p>'
-        . '<p>O instalador vai pedir a chave acima. Ela vale para até 2 computadores. Guarde este e-mail.</p>';
+        . '<p>O instalador vai pedir a chave acima. Ela vale para até 2 computadores. A licença é anual e renova sozinha; se a assinatura for cancelada, ela para de valer no fim do período pago. Guarde este e-mail.</p>';
     return enviar_email($para, 'Sua chave do Coffee OS', $html);
 }
 
