@@ -6,7 +6,9 @@ Você instala uma vez. Depois, em qualquer pasta que seja o seu negócio, o Clau
 
 ## Instalar
 
-No Claude Code, em qualquer pasta:
+**Primeira vez? Siga o [Guia de instalação passo a passo](docs/GUIA-INSTALACAO.md)** ou baixe a [versão em PDF](docs/Guia-Instalacao-Coffee-OS.pdf) (Windows e Mac, do zero, com solução de problemas).
+
+Já tem o Claude Code e o acesso ao repositório? No Claude Code, em qualquer pasta:
 
 ```
 /plugin marketplace add coffeeassessoria/coffee-os
@@ -54,7 +56,7 @@ Prefere que a IA faça tudo? Copie o texto de [INSTALAR.md](INSTALAR.md) e cole 
 | `/coffee:resgate-leads` | Missão de resgate de leads parados e nutrição mensal. |
 | `/coffee:objecoes` | Respostas às objeções com perguntas e mapa de objeções do negócio. |
 | `/coffee:proposta` | Proposta em 3 opções com preço calculado, condições e fechamento. |
-| `/coffee:instalar-sfx` | Baixa a biblioteca de efeitos sonoros e cria o catálogo para os vídeos motion. |
+| `/coffee:instalar-sfx` | Baixa a biblioteca de efeitos sonoros (pacotes .zip no Drive, listados em `sfx/manifesto.json`) e cria o catálogo para os vídeos motion. |
 | `/coffee:novo-projeto` | Pasta do cliente com ficha completa (inclui "Nunca usar"), briefing e histórico. |
 | `/coffee:guia-visual` | Mede o que o cliente já publica e escreve o guia visual que toda arte segue. |
 | `/coffee:aprovar-post` | Fila de aprovação dos posts, um por vez. |

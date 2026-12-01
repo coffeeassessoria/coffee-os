@@ -136,7 +136,7 @@ test('cada comando do catálogo tem skill, atalho na pasta e exemplo no guia', (
   for (const c of [...guia.CATALOGO.comandos, { id: 'ajuda' }]) {
     const skill = join(RAIZ, 'skills', c.id, 'SKILL.md')
     assert.ok(existsSync(skill), `skill ${c.id}`)
-    assert.match(readFileSync(skill, 'utf8'), new RegExp(`^---\\nname: ${c.id}\\n`), `frontmatter ${c.id}`)
+    assert.match(readFileSync(skill, 'utf8').replaceAll('\r\n', '\n'), new RegExp(`^---\\nname: ${c.id}\\n`), `frontmatter ${c.id}`)
     assert.ok(existsSync(join(RAIZ, 'templates', 'workspace', '.claude', 'commands', `${c.id}.md`)), `atalho ${c.id}`)
     if (c.exemplo) {
       assert.ok(guiaMd.includes(c.exemplo), `exemplo de ${c.id} no guia.md`)
