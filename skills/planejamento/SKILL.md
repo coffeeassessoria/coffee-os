@@ -3,7 +3,7 @@ name: planejamento
 description: >
   Monta o calendário de conteúdo do mês: 12 ideias, 12 artes sugeridas e a ordem de postagem, e
   coloca tudo na agenda do /abrir. Use quando o usuário disser "planejar o mês", "calendário de
-  posts", "o que postar esse mês" ou rodar /planejamento ou /coffee:planejamento.
+  posts", "calendário do mês", "planejar a campanha", "o que postar esse mês" ou rodar /planejamento ou /coffee:planejamento.
 argument-hint: ideia + finalidade
 ---
 

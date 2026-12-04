@@ -3,7 +3,7 @@ name: novo-projeto
 description: >
   Cria a pasta de um cliente ou projeto novo dentro do negócio, com ficha, briefing e pastas de entrega,
   depois de uma entrevista curta. Use quando o usuário disser "novo cliente", "novo projeto", "abrir pasta
-  do cliente", "começar um job" ou rodar /coffee:novo-projeto.
+  do cliente", "começar um job", "onboarding do cliente", "cliente novo fechou" ou rodar /coffee:novo-projeto.
 ---
 
 # /coffee:novo-projeto

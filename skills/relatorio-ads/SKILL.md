@@ -3,7 +3,7 @@ name: relatorio-ads
 description: >
   Relatório semanal ou mensal de anúncios (Meta Ads e Google Ads) a partir dos arquivos exportados:
   quanto gastou, quanto voltou, o que funciona e o que cortar. Use quando o usuário disser "relatório de anúncios",
-  "como estão os ads", "ROI", "custo por lead" ou rodar /coffee:relatorio-ads.
+  "como estão os ads", "ROI", "custo por lead", "relatório do mês", "relatório de performance" ou rodar /coffee:relatorio-ads.
 ---
 
 # /coffee:relatorio-ads: os anúncios valeram a pena?

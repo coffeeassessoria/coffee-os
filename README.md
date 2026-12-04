@@ -27,6 +27,8 @@ Com pressa? Rode só `/coffee:abrir`: o Guia faz 3 perguntas e já começa a tra
 
 O Guia guarda o perfil e a agenda em SQLite (`_coffee/coffee.db`), com o SQLite que já vem no Node.js 22.13 ou mais novo. Nada para instalar.
 
+Primeira vez? Siga [docs/primeiros-passos.md](docs/primeiros-passos.md). Deu erro? Veja [docs/solucao-de-problemas.md](docs/solucao-de-problemas.md). O que mudou em cada versão está no [CHANGELOG.md](CHANGELOG.md).
+
 Prefere que a IA faça tudo? Copie o texto de [INSTALAR.md](INSTALAR.md) e cole na conversa.
 
 Venda, chaves e bloqueio de acesso (Stripe + Hostinger): veja [licenca/README.md](licenca/README.md).
@@ -78,7 +80,7 @@ Venda, chaves e bloqueio de acesso (Stripe + Hostinger): veja [licenca/README.md
 | `/coffee:salvar` | Salva o trabalho no Git (envio só quando pedir). |
 | `/coffee:mapear-rotinas` | Transforma tarefas repetidas em skills do próprio negócio. |
 
-Agentes especialistas: `estrategista-seo`, `gestor-trafego` e `revisor-criativo`. Padrões de qualidade e de arte em `padrao/`.
+Agentes especialistas, cada um com escopo fechado (quando chamar, o que recebe, o que entrega e o que não faz): `estrategista-seo`, `gestor-trafego` e `revisor-criativo`. Padrões de qualidade e de arte em `padrao/`.
 
 As skills comerciais ficam em stand-by quando o negócio não tem vendas e ligam com `/coffee:comercial-ativar`.
 
