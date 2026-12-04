@@ -2,11 +2,22 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "coffee",
   "displayName": "Coffee OS",
-  "version": "0.1.0",
+  "version": "2.0.0",
   "description": "O sistema operacional de vendas e marketing da Coffee para o Claude Code. A memória do seu negócio entra em toda sessão, o Padrão Coffee guia cada entrega, e as skills cuidam do comercial (atendimento, SDR, follow-up, resgate de leads) e da produção (sites, artes, carrossel, motion e CRM).",
-  "author": { "name": "Coffee Assessoria" },
+  "author": {
+    "name": "Coffee.IA"
+  },
   "license": "SEE LICENSE IN LICENSE",
-  "keywords": ["claude-code", "plugin", "vendas", "sdr", "follow-up", "marketing", "crm", "pt-br"],
-  "skills": "./skills/",
+  "keywords": [
+    "claude-code",
+    "plugin",
+    "marketing",
+    "agencia",
+    "social-media",
+    "trafego",
+    "vendas",
+    "sdr",
+    "pt-br"
+  ],
   "hooks": "./hooks/hooks.json"
 }
